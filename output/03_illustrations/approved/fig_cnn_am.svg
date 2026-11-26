@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" width="760" height="310" style="background:#ffffff;font-family:'Noto Sans Ethiopic', 'Noto Serif Ethiopic', sans-serif;">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a5f"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect x="6" y="6" width="748" height="298" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="6" y="6" width="748" height="42" rx="10" fill="#1e3a5f"/>
+  <rect x="6" y="34" width="748" height="14" fill="#1e3a5f"/>
+  <text x="380" y="33" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold">የኮንቮሉሽናል ኒውራል ኔትወርክ (CNN) መዋቅር</text>
+      <rect x="40" y="95" width="95" height="115" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+      <text x="87" y="148" text-anchor="middle" font-size="13" font-weight="bold">ግብዓት ምስል</text>
+      <text x="87" y="168" text-anchor="middle" font-size="11" fill="#0369a1">(Pixels)</text>
+
+      <rect x="180" y="85" width="120" height="135" rx="6" fill="#dcfce7" stroke="#0f766e" stroke-width="2"/>
+      <rect x="192" y="97" width="96" height="111" rx="4" fill="#bbf7d0" stroke="#0f766e"/>
+      <text x="240" y="148" text-anchor="middle" font-size="13" font-weight="bold" fill="#065f46">ኮንቮሉሽን</text>
+      <text x="240" y="168" text-anchor="middle" font-size="11" fill="#047857">(የባህሪ ማጣሪያዎች)</text>
+
+      <rect x="345" y="102" width="105" height="100" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+      <text x="397" y="148" text-anchor="middle" font-size="13" font-weight="bold" fill="#92400e">ፑሊንግ</text>
+      <text x="397" y="168" text-anchor="middle" font-size="11" fill="#78350f">(Pooling)</text>
+
+      <rect x="495" y="95" width="110" height="115" rx="6" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+      <text x="550" y="148" text-anchor="middle" font-size="13" font-weight="bold" fill="#4c1d95">ጥልቅ ንብርብር</text>
+      <text x="550" y="168" text-anchor="middle" font-size="11" fill="#5b21b6">(Fully Connected)</text>
+
+      <rect x="645" y="115" width="80" height="75" rx="8" fill="#1e3a5f"/>
+      <text x="685" y="148" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">ምደባ</text>
+      <text x="685" y="166" text-anchor="middle" font-size="11" fill="#93c5fd">(ውጤት)</text>
+
+      <line x1="135" y1="152" x2="175" y2="152" stroke="#1e3a5f" stroke-width="2.2" marker-end="url(#arrow)"/>
+      <line x1="300" y1="152" x2="340" y2="152" stroke="#1e3a5f" stroke-width="2.2" marker-end="url(#arrow)"/>
+      <line x1="450" y1="152" x2="490" y2="152" stroke="#1e3a5f" stroke-width="2.2" marker-end="url(#arrow)"/>
+      <line x1="605" y1="152" x2="640" y2="152" stroke="#1e3a5f" stroke-width="2.2" marker-end="url(#arrow)"/>
+
+      <text x="380" y="275" text-anchor="middle" font-size="12" fill="#475569">ከጠርዞችና ቅርፆች አንስቶ እስከ ሙሉ ነገሮች ድረስ ተዋረዳዊ የእይታ ባህሪያትን መለየት</text>
+    </svg>

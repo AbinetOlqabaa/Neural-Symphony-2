@@ -1,0 +1,7 @@
+{
+  "name": "Neural Symphony",
+  "description": "Minimal full-stack kernel for the Neural Symphony book translation application.",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

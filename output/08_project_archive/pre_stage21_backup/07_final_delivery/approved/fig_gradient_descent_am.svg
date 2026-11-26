@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 320" width="740" height="320" style="background:#ffffff;font-family:'Noto Sans Ethiopic', 'Noto Serif Ethiopic', sans-serif;">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a5f"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect x="6" y="6" width="728" height="308" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="6" y="6" width="728" height="42" rx="10" fill="#1e3a5f"/>
+  <rect x="6" y="34" width="728" height="14" fill="#1e3a5f"/>
+  <text x="370" y="33" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold">ግሬዲየንት ዲሴንት፦ በስህተት መልክዓ ምድር ቁልቁል መጓዝ</text>
+      <line x1="90" y1="255" x2="660" y2="255" stroke="#475569" stroke-width="1.8"/>
+      <line x1="90" y1="75" x2="90" y2="255" stroke="#475569" stroke-width="1.8"/>
+      <text x="72" y="165" text-anchor="middle" font-size="12" font-weight="bold" fill="#334155" transform="rotate(-90 72 165)">የስህተት መጠን L(w)</text>
+      <text x="375" y="278" text-anchor="middle" font-size="12" font-weight="bold" fill="#334155">የሞዴል ሚዛን (w)</text>
+
+      <path d="M 140 95 Q 375 360 610 95" fill="none" stroke="#1e3a5f" stroke-width="3.5"/>
+      <circle cx="542" cy="147" r="7" fill="#dc2626"/>
+      <text x="580" y="138" font-size="12" font-weight="bold" fill="#dc2626">የመነሻ ግምት</text>
+      <line x1="542" y1="147" x2="482" y2="189" stroke="#b45309" stroke-width="2.5" marker-end="url(#arrowAmber)"/>
+      <circle cx="480" cy="191" r="6" fill="#d97706"/>
+      <text x="498" y="206" font-size="12" fill="#92400e">ቀጣይ እርምጃ (−η∇L)</text>
+      <line x1="480" y1="191" x2="420" y2="218" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrowTeal)"/>
+      <circle cx="375" cy="227" r="8" fill="#0f766e"/>
+      <text x="375" y="247" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f766e">ዝቅተኛ ስህተት (Minimum)</text>
+    </svg>

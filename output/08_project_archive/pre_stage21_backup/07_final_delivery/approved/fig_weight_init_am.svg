@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" style="background:#ffffff;font-family:'Noto Sans Ethiopic', 'Noto Serif Ethiopic', sans-serif;">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a5f"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect x="6" y="6" width="748" height="308" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="6" y="6" width="748" height="42" rx="10" fill="#1e3a5f"/>
+  <rect x="6" y="34" width="748" height="14" fill="#1e3a5f"/>
+  <text x="380" y="33" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold">የሚዛን ጅምር እሴት አሰጣጥ (Weight Initialization Strategies)</text>
+      <rect x="55" y="135" width="165" height="60" rx="8" fill="#1e3a5f"/>
+      <text x="137" y="162" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">የጅምር እሴት አሰጣጥ</text>
+      <text x="137" y="180" text-anchor="middle" fill="#cbd5e1" font-size="11">(Initialization)</text>
+
+      <rect x="275" y="88" width="165" height="50" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>
+      <text x="357" y="110" text-anchor="middle" font-size="12" font-weight="bold">ያለ ቅድመ-ስልጠና</text>
+      <text x="357" y="127" text-anchor="middle" font-size="11" fill="#0369a1">(Without pre-training)</text>
+
+      <rect x="275" y="190" width="165" height="50" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.8"/>
+      <text x="357" y="212" text-anchor="middle" font-size="12" font-weight="bold">ከቅድመ-ስልጠና ጋር</text>
+      <text x="357" y="229" text-anchor="middle" font-size="11" fill="#5b21b6">(With pre-training)</text>
+
+      <rect x="495" y="68" width="220" height="42" rx="6" fill="#fef3c7" stroke="#d97706"/>
+      <text x="605" y="94" text-anchor="middle" font-size="12" font-weight="bold" fill="#92400e">በዘፈቀደ / በክፍል-ስፋት (Xavier / He)</text>
+
+      <rect x="495" y="124" width="220" height="42" rx="6" fill="#dcfce7" stroke="#0f766e"/>
+      <text x="605" y="150" text-anchor="middle" font-size="12" font-weight="bold" fill="#065f46">በውሂብ የተመሠረተ (Data-driven)</text>
+
+      <rect x="495" y="188" width="220" height="42" rx="6" fill="#f1f5f9" stroke="#64748b"/>
+      <text x="605" y="214" text-anchor="middle" font-size="12" font-weight="bold" fill="#334155">ድብልቅ እና ራስ-ተቆጣጣሪ ቅድመ-ስልጠና</text>
+
+      <line x1="220" y1="155" x2="271" y2="115" stroke="#1e3a5f" stroke-width="2" marker-end="url(#arrow)"/>
+      <line x1="220" y1="175" x2="271" y2="215" stroke="#1e3a5f" stroke-width="2" marker-end="url(#arrow)"/>
+      <line x1="440" y1="108" x2="491" y2="90" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arrow)"/>
+      <line x1="440" y1="120" x2="491" y2="145" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arrow)"/>
+      <line x1="440" y1="215" x2="491" y2="210" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+      <text x="380" y="288" text-anchor="middle" font-size="12" fill="#475569">ሚዛኖችን በትክክለኛ ስርጭት መጀመር የግሬዲየንት መጥፋትንና መፈንዳትን ይከላከላል</text>
+    </svg>

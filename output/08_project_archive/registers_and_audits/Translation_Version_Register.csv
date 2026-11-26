@@ -1,0 +1,58 @@
+order,unit_id,kind,source_title,expected_segs,draft_segs,reviewed_segs,segs_refined_in_review,draft_sha12,reviewed_sha12,archive_sha12,rev_vs_archive,authoritative_file
+1,fm01_cover,front_matter,Title Page / Cover,3,3,3,0,372d922eb260,3bf02349ecbe,3bf02349ecbe,IDENTICAL,output/02_reviewed_chapters/fm01_cover.md
+2,fm02_copyright,front_matter,Copyright & Publication Information,8,8,8,1,320adbff0595,043dc448a403,043dc448a403,IDENTICAL,output/02_reviewed_chapters/fm02_copyright.md
+3,fm03_dedication,front_matter,Dedication,2,2,2,0,b9a2d7fe3be8,80bfcd8f217e,80bfcd8f217e,IDENTICAL,output/02_reviewed_chapters/fm03_dedication.md
+4,fm04_toc,front_matter,Table of Contents,27,27,27,0,d03c1b9fe67c,d7fae43d4d58,d7fae43d4d58,IDENTICAL,output/02_reviewed_chapters/fm04_toc.md
+5,fm05_authors_note,front_matter,Author's Note,2,2,2,0,11048377e651,87f82a6cce25,87f82a6cce25,IDENTICAL,output/02_reviewed_chapters/fm05_authors_note.md
+6,fm06_preface,front_matter,Preface: The Whisper Before the Storm,5,5,5,1,fe69cd3b8770,b16f9019ff2f,b16f9019ff2f,IDENTICAL,output/02_reviewed_chapters/fm06_preface.md
+7,part01,part,Part I: Historical Foundations of Deep Learning — The Seeds of Intelligence,6,6,6,0,b5a6cc006258,05ba8c2c7698,05ba8c2c7698,IDENTICAL,output/02_reviewed_chapters/part01.md
+8,ch01,chapter,Chapter 1: Ancient Whispers: The Seeds of Intelligence,12,12,12,1,ad0c06cb0a96,71923d494ec2,71923d494ec2,IDENTICAL,output/02_reviewed_chapters/ch01.md
+9,ch02,chapter,Chapter 2: Logic and the Clockwork Mind,13,13,13,2,377f2c956d95,bfd4ea3bad27,bfd4ea3bad27,IDENTICAL,output/02_reviewed_chapters/ch02.md
+10,part02,part,Part II: The Cybernetics Era — The Spark of Mind-Machine Romance,7,7,7,0,f94a6d6db821,96ba69fa1056,96ba69fa1056,IDENTICAL,output/02_reviewed_chapters/part02.md
+11,ch03,chapter,Chapter 3: McCulloch & Pitts: The Logic of Thought,16,16,16,3,8649b36094db,1d57a30a625f,1d57a30a625f,IDENTICAL,output/02_reviewed_chapters/ch03.md
+12,ch04,chapter,Chapter 4: Hebbian Learning: The Birth of Memory,19,19,19,4,bde2394f72ad,7f6f848c839b,7f6f848c839b,IDENTICAL,output/02_reviewed_chapters/ch04.md
+13,ch05,chapter,Chapter 5: Norbert Wiener and Cybernetics: Feedback is Life,23,23,23,3,cc6d5f21c37d,eee0de672042,eee0de672042,IDENTICAL,output/02_reviewed_chapters/ch05.md
+14,part03,part,Part III: The First Machines That Thought — Early Neural Networks,6,6,6,0,cc5e48a6df4e,5efd0406f403,5efd0406f403,IDENTICAL,output/02_reviewed_chapters/part03.md
+15,ch06,chapter,Chapter 6: Rosenblatt's Perceptron: Mind in Hardware,28,28,28,1,06d4fce4201c,de091881085d,de091881085d,IDENTICAL,output/02_reviewed_chapters/ch06.md
+16,ch07,chapter,Chapter 7: Adaline: Analog Brains,23,23,23,0,935564ef49ae,e37023ce1be3,e37023ce1be3,IDENTICAL,output/02_reviewed_chapters/ch07.md
+17,part04,part,Part IV: The Winter — When the Dream Went Cold,7,7,7,0,b8a9c0a8f90b,cdb1d008af66,cdb1d008af66,IDENTICAL,output/02_reviewed_chapters/part04.md
+18,ch08,chapter,Chapter 8: The First AI Winter (1974-1980),28,28,28,2,ee4a21f0fdea,9d6f0b1b0eb2,9d6f0b1b0eb2,IDENTICAL,output/02_reviewed_chapters/ch08.md
+19,part05,part,Part V: The Revival — Awakening the Depths,6,6,6,0,d3cb8c10026b,d3a37741e1be,d3a37741e1be,IDENTICAL,output/02_reviewed_chapters/part05.md
+20,ch09,chapter,Chapter 9: Backpropagation Reborn (1986),30,30,30,2,417a5e116210,4f4aa2dcda12,4f4aa2dcda12,IDENTICAL,output/02_reviewed_chapters/ch09.md
+21,ch10,chapter,Chapter 10: The Rise of the Multi-Layer Perceptron (MLP),28,28,28,3,451e10843730,b9ed24720599,b9ed24720599,IDENTICAL,output/02_reviewed_chapters/ch10.md
+22,part06,part,Part VI: The Rise of Deep Architectures — Building the Mind's Cathedral,11,11,11,0,1ce763ec9163,46f68ce51f1b,46f68ce51f1b,IDENTICAL,output/02_reviewed_chapters/part06.md
+23,ch11,chapter,Chapter 11: The Awakening of Depth,30,30,30,3,b8f783abd7e4,0146f4f3bcbb,0146f4f3bcbb,IDENTICAL,output/02_reviewed_chapters/ch11.md
+24,ch12,chapter,Chapter 12: The Layered Renaissance: Stacking with Purpose,28,28,28,2,6eaf1e68dd14,e073522f6b44,e073522f6b44,IDENTICAL,output/02_reviewed_chapters/ch12.md
+25,ch13,chapter,Chapter 13: ReLU: The Spark That Ignited the Depth,20,20,20,1,a318c90de9ad,a2b9f3f405b4,a2b9f3f405b4,IDENTICAL,output/02_reviewed_chapters/ch13.md
+26,ch14,chapter,Chapter 14: Dropout and Regularization: Chaos as Teacher,28,28,28,4,200d7f6e24a0,ffe651d6d6e4,ffe651d6d6e4,IDENTICAL,output/02_reviewed_chapters/ch14.md
+27,ch15,chapter,Chapter 15: GPUs — The Muscle Behind the Dream,28,28,28,3,2dfa14fdc77e,0ddaf897b1f6,0ddaf897b1f6,IDENTICAL,output/02_reviewed_chapters/ch15.md
+28,ch16,chapter,Chapter 16: ImageNet and the Fall of Old AI,29,29,29,2,cfeb8edff493,4b005a42610d,4b005a42610d,IDENTICAL,output/02_reviewed_chapters/ch16.md
+29,ch17,chapter,Chapter 17: Philosophers of Code: The Deep Learning Guild Awakens,28,28,28,4,71eb4de7de65,aa5736857173,aa5736857173,IDENTICAL,output/02_reviewed_chapters/ch17.md
+30,part07,part,Part VII: The Age of Convolutions and Recurrent Fire — Where Space Meets Time,8,8,8,0,20dd22eee530,e8473e720361,e8473e720361,IDENTICAL,output/02_reviewed_chapters/part07.md
+31,ch18,chapter,Chapter 18: Convolutional Neural Networks: The Eyes That Learned to See,19,19,19,1,37346c588241,13c3a5c38a99,13c3a5c38a99,IDENTICAL,output/02_reviewed_chapters/ch18.md
+32,ch19,chapter,Chapter 19: Recurrent Neural Networks: The Memory Keepers,30,30,30,3,bc24b5934a57,727ae8eaf607,727ae8eaf607,IDENTICAL,output/02_reviewed_chapters/ch19.md
+33,ch20,chapter,Chapter 20: The Poetry of Layers — Where Space Meets Time,30,30,30,3,c78e031f9e95,506097f45f79,506097f45f79,IDENTICAL,output/02_reviewed_chapters/ch20.md
+34,ch21,chapter,Chapter 21: Philosophical Musings: The Neural Odyssey Continues,21,21,21,0,8a503674c2e8,abd429d7637a,abd429d7637a,IDENTICAL,output/02_reviewed_chapters/ch21.md
+35,part08,part,Part VIII: Optimization and Training — The Alchemy of Mind Refinement,16,16,16,0,3f9ae9b101d9,4ac43cb789e3,4ac43cb789e3,IDENTICAL,output/02_reviewed_chapters/part08.md
+36,ch22,chapter,Chapter 22: The Art of Gradient Descent — A Journey Down the Slope,20,20,20,0,94c15bdfde04,998df678ceeb,998df678ceeb,IDENTICAL,output/02_reviewed_chapters/ch22.md
+37,ch23,chapter,Chapter 23: The Subtleties of Initialization and Normalization,22,22,22,0,f3848f315a1e,3c52ec3fe993,3c52ec3fe993,IDENTICAL,output/02_reviewed_chapters/ch23.md
+38,ch24,chapter,Chapter 24: Regularization — The Poetry of Restraint,20,20,20,0,0f2814d99701,35670b945f4f,35670b945f4f,IDENTICAL,output/02_reviewed_chapters/ch24.md
+39,ch25,chapter,Chapter 25: The Curse and Blessing of Non-Convexity,20,20,20,0,f68dff5d1d8f,1874b321865a,1874b321865a,IDENTICAL,output/02_reviewed_chapters/ch25.md
+40,ch26,chapter,Chapter 26: The Dance of Hyperparameters,21,21,21,0,d97e761c438e,cea6ead60917,cea6ead60917,IDENTICAL,output/02_reviewed_chapters/ch26.md
+41,part09,part,Part IX: Energy-Based Models — The Quiet Pulse Beneath Learning,14,14,14,0,dcef0406821a,23142654343a,23142654343a,IDENTICAL,output/02_reviewed_chapters/part09.md
+42,ch27,chapter,Chapter 27: The Philosophy of Energy-Based Models (EBMs),22,22,22,0,b00b84f93261,6fc8e5c28efd,6fc8e5c28efd,IDENTICAL,output/02_reviewed_chapters/ch27.md
+43,ch28,chapter,Chapter 28: The Elegance of Minimum Energy States,21,21,21,0,9b6b7c7e795d,f2ec34ff827d,f2ec34ff827d,IDENTICAL,output/02_reviewed_chapters/ch28.md
+44,ch29,chapter,Chapter 29: Applications and Philosophical Reach,21,21,21,0,e80b97869ba7,2611eebd2580,2611eebd2580,IDENTICAL,output/02_reviewed_chapters/ch29.md
+45,ch30,chapter,Chapter 30: Challenges and the Road Ahead,21,21,21,0,36b91a6d7378,9ce8540384b1,9ce8540384b1,IDENTICAL,output/02_reviewed_chapters/ch30.md
+46,part10,part,Part X: Self-Supervised Learning — The Mind's Introspective Dance,8,8,8,1,66cdde12def8,1c950d41a3a3,1c950d41a3a3,IDENTICAL,output/02_reviewed_chapters/part10.md
+47,ch31,chapter,Chapter 31: Learning Without Labels — The Renaissance of Curiosity,21,21,21,0,564801018160,f144e63f0dc6,f144e63f0dc6,IDENTICAL,output/02_reviewed_chapters/ch31.md
+48,ch32,chapter,Chapter 32: The Architectures of Inner Dialogue,20,20,20,0,e74b900729bd,43d4a821e80d,43d4a821e80d,IDENTICAL,output/02_reviewed_chapters/ch32.md
+49,ch33,chapter,Chapter 33: Energy-Based Models' Kindred Spirit,20,20,20,0,4cd3f54bde6c,4485719af89c,4485719af89c,IDENTICAL,output/02_reviewed_chapters/ch33.md
+50,ch34,chapter,Chapter 34: Toward Robustness and Generalization,22,22,22,0,91eae83b70f7,9b71cdfd753c,9b71cdfd753c,IDENTICAL,output/02_reviewed_chapters/ch34.md
+51,part11,part,Part XI: Toward Intelligence — The Dream Beyond Calculation,7,7,7,1,00d52e07a286,0ca5d9de0ec9,0ca5d9de0ec9,IDENTICAL,output/02_reviewed_chapters/part11.md
+52,ch35,chapter,Chapter 35: The Long Shadow of Common Sense,21,21,21,0,b711a8625324,d6c4e209280d,d6c4e209280d,IDENTICAL,output/02_reviewed_chapters/ch35.md
+53,ch36,chapter,Chapter 36: The Promise of Self-Supervision,22,22,22,0,0ec7dabae103,22a138fb8964,22a138fb8964,IDENTICAL,output/02_reviewed_chapters/ch36.md
+54,ch37,chapter,Chapter 37: The Next Frontier: General and Robust AI,22,22,22,0,4e08295b51c3,afc9e95edfbd,afc9e95edfbd,IDENTICAL,output/02_reviewed_chapters/ch37.md
+55,bm01_glossary,back_matter,Glossary,49,49,49,0,8db9c31088c8,abbd5e9efaae,abbd5e9efaae,IDENTICAL,output/02_reviewed_chapters/bm01_glossary.md
+56,bm02_index,back_matter,Index,84,84,84,0,7dff2e7cf990,854e6bc55436,854e6bc55436,IDENTICAL,output/02_reviewed_chapters/bm02_index.md
+57,var_p52_55_misbound,variant_insert,"Source Variant & Misbound Pages (Part VIII Opener Variant, Part XI Opener Variant, Chapter 37 Alternate Opening, Glossary A–D Supplement)",48,48,48,0,783c0a8b0ede,e11293a9ed54,e11293a9ed54,IDENTICAL,output/02_reviewed_chapters/var_p52_55_misbound.md

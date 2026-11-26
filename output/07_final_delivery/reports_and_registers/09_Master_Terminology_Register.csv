@@ -1,0 +1,65 @@
+english_term,approved_amharic,alternatives,usage_note,first_occurrence,chapter_refs,source_pages,status,decision_id,corpus_and_svg_hits,audit_status
+Deep Learning,ዲፕ ለርኒንግ,,Mandatory policy term (ጥልቅ ትምህርት avoided as primary per policy),Preface,Preface;Ch01-37;Glossary,p.4;p.6;p.100,Approved,TERM-001,143,VERIFIED
+Machine Learning,ማሽን ለርኒንግ,,Mandatory policy term,Preface,Preface;Ch09-37,p.6;p.107,Approved,TERM-002,31,VERIFIED
+Neuron,ኒውሮን,,Mandatory policy term,Ch02,Ch02-37;Glossary,p.9;p.11;p.100,Approved,TERM-003,28,VERIFIED
+Neurons,ኒውሮኖች,,Mandatory policy term,Ch02,Ch02-37,p.9;p.12,Approved,TERM-004,53,VERIFIED
+Neural Network,ኒውራል ኔትወርክ,,Mandatory policy term,Preface,Preface;Ch02-37,p.6;p.9,Approved,TERM-005,47,VERIFIED
+Neural Networks,ኒውራል ኔትወርኮች,,Mandatory policy term,Preface,Preface;PartII-XI,p.6;p.10,Approved,TERM-006,169,VERIFIED
+Artificial Intelligence,አርቲፊሻል ኢንተለጀንስ,,Mandatory policy term (AI / አርቲፊሻል ኢንተለጀንስ),Dedication,Dedication;Ch01-37;Glossary,p.3;p.8;p.100,Approved,TERM-007,189,VERIFIED
+Algorithm,አልጎሪዝም,,Mandatory policy term,Preface,Preface;Ch04-37,p.6;p.12,Approved,TERM-008,13,VERIFIED
+Perceptron,ፐርሴፕትሮን,,Mandatory policy term,TOC,TOC;Ch03;Ch06;Ch07;Ch08;Ch10;Glossary,p.4;p.11;p.15;p.100,Approved,TERM-009,58,VERIFIED
+Backpropagation,ባክፕሮፓጌሽን,,Mandatory policy term,Preface,Preface;Ch05;Ch09;Ch10;Ch11;Glossary,p.6;p.13;p.22;p.100,Approved,TERM-010,38,VERIFIED
+Convolutional Neural Network,ኮንቮሉሽናል ኒውራል ኔትወርክ,,Mandatory policy term (CNN),TOC,TOC;Ch16-20;Glossary,p.4;p.44;p.50;p.55,Approved,TERM-011,6,VERIFIED
+Recurrent Neural Network,ሪከረንት ኒውራል ኔትወርክ,,Mandatory policy term (RNN),TOC,TOC;Ch19-20;Ch23,p.4;p.56;p.68,Approved,TERM-012,2,VERIFIED
+Transformer,ትራንስፎርመር,,Mandatory policy term,Ch19,Ch19;Ch23;Ch31;Ch32,p.57;p.58;p.86;p.87,Approved,TERM-013,5,VERIFIED
+Gradient Descent,ግሬዲየንት ዲሴንት,,Mandatory policy term,TOC,TOC;Ch09;Ch22;Ch25;Ch26;Ch28,p.4;p.22;p.65;p.71,Approved,TERM-014,29,VERIFIED
+Activation Function,አክቲቬሽን ፋንክሽን,,Mandatory policy term,Ch10,Ch10;Ch11;Ch13;Ch18;Glossary,p.25;p.26;p.35;p.55,Approved,TERM-015,6,VERIFIED
+Dataset,ዳታሴት,,Mandatory policy term,Ch15,Ch15;Ch16;Ch30;Ch31;Ch34;Ch36,p.40;p.43;p.82;p.86,Approved,TERM-016,5,VERIFIED
+Training,ስልጠና,,Mandatory policy term (model training context),Ch04,Ch04-37,p.12;p.22,Approved,TERM-017,66,VERIFIED
+Model,ሞዴል,,Mandatory policy term,Ch02,Ch02-37,p.9;p.11,Approved,TERM-018,38,VERIFIED
+Token,ቶከን,,Mandatory policy term,Ch32,Language/Transformer contexts,p.87,Approved,TERM-019,4,VERIFIED
+Embedding,ኢምቤዲንግ,,Mandatory policy term (word embeddings),Ch17,Ch17,p.47,Approved,TERM-020,0,VERIFIED
+Computer Vision,ኮምፒውተር ቪዥን,,Mandatory policy term,Ch14,Ch14;Ch16;Ch17;Ch18;Ch29;Ch37,p.39;p.43;p.46;p.80,Approved,TERM-021,21,VERIFIED
+Natural Language Processing,ናቹራል ላንግዌጅ ፕሮሰሲንግ,,Mandatory policy term,Ch08,Ch08;Ch16;Ch17;Ch19;Ch29,p.18;p.44;p.47;p.57,Approved,TERM-022,11,VERIFIED
+Cybernetics,ሳይበርኔቲክስ,,Core book domain term (Part II / Ch 5 / Glossary),TOC,TOC;PartII;Ch05;Glossary,p.4;p.10;p.13;p.100,Approved,TERM-023,22,VERIFIED
+Feedback Loop,ፊድባክ ሉፕ (የግብረመልስ ዑደት),,Use የግብረመልስ ዑደት or ፊድባክ ሉፕ consistently (prefer የግብረመልስ ዑደት [ፊድባክ ሉፕ] at first occurrence),Ch05,Ch05;Ch19;Glossary,p.13;p.56;p.100,Approved,TERM-024,0,VERIFIED
+Adaline,አዳላይን (Adaline),,Adaptive Linear Neuron proper architecture name,TOC,TOC;PartIII;Ch07;Glossary,p.4;p.14;p.16;p.100,Approved,TERM-025,29,VERIFIED
+Multi-Layer Perceptron (MLP),መልቲ-ሌየር ፐርሴፕትሮን (MLP),,Architecture name,TOC,TOC;PartV;Ch10;Glossary,p.4;p.21;p.25;p.100,Approved,TERM-026,11,VERIFIED
+ReLU (Rectified Linear Unit),ሬሉ (ReLU / ሬክቲፋይድ ሊኒየር ዩኒት),,Activation function name; preserve f(x) = max(0, x),TOC,TOC;PartVI;Ch13;Ch16;Glossary,p.4;p.28;p.35;p.100,Approved; TERM-027,12,VERIFIED
+Dropout,ድሮፕአውት (Dropout),,Regularization technique,TOC,TOC;PartVI;Ch14;Ch16;Ch24;Glossary,p.4;p.28;p.37;p.100,Approved,TERM-028,31,VERIFIED
+Regularization,ሬጉላራይዜሽን,,Training constraint technique,TOC,TOC;Ch14;Ch24;Ch25;Ch26;Glossary,p.4;p.37;p.69;p.100,Approved,TERM-029,55,VERIFIED
+Vanishing Gradient Problem,የቫኒሺንግ ግሬዲየንት ችግር (የሚጠፋ ግሬዲየንት),,Key deep learning bottleneck,Ch09,Ch09;Ch10;Ch11;Ch12;Ch13;Ch19,p.23;p.26;p.29;p.57,Approved,TERM-030,12,VERIFIED
+Overfitting,ኦቨርፊቲንግ (ከልክ ያለፈ መላመድ),,Generalization failure mode,Ch14,Ch14;Ch18;Ch24;Glossary,p.37;p.50;p.69;p.100,Approved,TERM-031,11,VERIFIED
+Loss Function,ሎስ ፋንክሽን (የስህተት መጠን ተግባር),,Objective function minimized during training,Ch09,Ch09;Ch14;Ch22;Ch24;Glossary,p.22;p.38;p.66;p.100,Approved,TERM-032,4,VERIFIED
+Synaptic Weight / Weight,ሳይናፕቲክ ሚዛን / ሚዛን (weight),,Connection parameter w_ij / w_i,Ch03,Ch03;Ch04;Ch06;Ch07;Ch09;Ch23,p.11;p.12;p.15;p.67,Approved,TERM-033,1,VERIFIED
+Hidden Layer,ድብቅ ንብርብር (hidden layer),,Intermediate neural layer,Ch06,Ch06;Ch10,p.15;p.25;p.26,Approved,TERM-034,5,VERIFIED
+Energy-Based Model (EBM),ኢነርጂ-ቤዝድ ሞዴል (EBM / በኃይል ላይ የተመሠረተ ሞዴል),,Part IX & X core family,TOC,TOC;PartIX;Ch27-30;Ch33,p.4;p.75-83;p.89-90,Approved,TERM-035,1,VERIFIED
+Self-Supervised Learning,ራስ-ተቆጣጣሪ ትምህርት (ሰልፍ-ሱፐርቫይዝድ ለርኒንግ),,Part X & XI core paradigm,TOC,TOC;PartX;Ch31-34;Ch36,p.4;p.84-92;p.96-97,Approved,TERM-036,56,VERIFIED
+Long Short-Term Memory (LSTM),ሎንግ ሾርት-ተርም ሜሞሪ (LSTM),,Gated recurrent architecture,Ch19,Ch19;Ch20,p.57;p.60,Approved,TERM-037,2,VERIFIED
+Gated Recurrent Unit (GRU),ጌትድ ሪከረንት ዩኒት (GRU),,Simplified gated recurrent architecture,Ch19,Ch19,p.57,Approved,TERM-038,1,VERIFIED
+Batch Normalization,ባች ኖርማላይዜሽን (Batch Normalization),,Layer normalization variant,Ch14,Ch14;Ch23;Glossary,p.38;p.67;p.68;p.55,Approved,TERM-039,11,VERIFIED
+Layer Normalization,ሌየር ኖርማላይዜሽን (Layer Normalization),,Feature-wise normalization,Ch23,Ch23,p.67;p.68,Approved,TERM-040,3,VERIFIED
+Residual Network (ResNet),ሬዚዱዋል ኔትወርክ (ResNet),,Skip-connection architecture,Ch12,Ch12;Ch18,p.32;p.51,Approved,TERM-041,0,VERIFIED
+Skip Connection,ስኪፕ ኮኔክሽን (አቋራጭ ግንኙነት),,Residual bypass path,Ch12,Ch12;Ch18,p.32;p.51,Approved,TERM-042,0,VERIFIED
+Attention Mechanism,አቴንሽን ሜካኒዝም (የትኩረት ስልት),,Sequence/multimodal weighting mechanism,Ch19,Ch19;Ch20;Ch32,p.57;p.58;p.60;p.87,Approved,TERM-043,0,VERIFIED
+Self-Attention,ሰልፍ-አቴንሽን (ራስ-ተኮር ትኩረት),,Transformer internal interaction mechanism,Ch32,Ch32,p.87;p.88,Approved,TERM-044,0,VERIFIED
+Contrastive Learning,ኮንትራስቲቭ ለርኒንግ (የንጽጽር ትምህርት),,Positive vs negative pair learning,Ch27,Ch27;Ch31;Ch33,p.77;p.85;p.86;p.89,Approved,TERM-045,9,VERIFIED
+Contrastive Divergence,ኮንትራስቲቭ ዳይቨርጀንስ (Contrastive Divergence),,Hinton EBM/RBM training method,Ch11,Ch11;Ch17;Ch28,p.30;p.46;p.79,Approved,TERM-046,6,VERIFIED
+Simulated Annealing,ሲሙሌትድ አኒሊንግ (Simulated Annealing),,Thermal optimization heuristic,Ch28,Ch28,p.79,Approved,TERM-047,4,VERIFIED
+Hyperparameter,ሃይፐርፓራሜትር,,Pre-training configuration parameter,TOC,TOC;Ch26;Ch30,p.4;p.73;p.74;p.82,Approved,TERM-048,10,VERIFIED
+Non-Convexity,ኖን-ኮንቬክሲቲ (ኢ-ኮንቬክስነት),,Optimization landscape geometry,TOC,TOC;Ch25,p.4;p.71;p.72,Approved,TERM-049,15,VERIFIED
+Generalization,ጄኔራላይዜሽን (አጠቃላይነት),,Out-of-sample transfer capability,TOC,TOC;Ch10;Ch14;Ch24;Ch34,p.4;p.27;p.37;p.91,Approved,TERM-050,25,VERIFIED
+Artificial General Intelligence (AGI),አርቲፊሻል ጄኔራል ኢንተለጀንስ (AGI),,General human-level AI,Ch37,Ch37;Glossary,p.54;p.55;p.98,Approved,TERM-051,3,VERIFIED
+Boolean Algebra,ቡሊያን አልጀብራ,,Boole's 1/0 logical algebra,Ch02,Ch02;Glossary,p.9;p.100,Approved,TERM-052,4,VERIFIED
+Turing Machine,ቱሪንግ ማሽን,,Alan Turing's abstract computation model,Ch02,Ch02;Ch03;Glossary,p.9;p.11;p.100,Approved,TERM-053,5,VERIFIED
+Turing Test,ቱሪንግ ቴስት (የቱሪንግ ፈተና),,Alan Turing's behavioral test,Ch02,Ch02;Glossary,p.9;p.100,Approved,TERM-054,2,VERIFIED
+Symbolic AI,ሲምቦሊክ AI (ምልክታዊ አርቲፊሻል ኢንተለጀንስ),,Rule-based explicit symbol paradigm,Ch06,Ch06;Ch08;Ch10;Ch16;Ch30;Ch35;Ch37,p.15;p.19;p.27;p.45,Approved,TERM-055,10,VERIFIED
+Connectionism,ኮኔክሽኒዝም,,Network-based learning paradigm,Ch06,Ch06;Ch10;Ch16,p.15;p.27;p.45,Approved,TERM-056,12,VERIFIED
+GPU (Graphics Processing Unit),ጂፒዩ (GPU — ግራፊክስ ፕሮሰሲንግ ዩኒት),,Parallel compute hardware,TOC,TOC;Ch15;Ch16;Glossary,p.4;p.40-44;p.100,Approved,TERM-057,41,VERIFIED
+CUDA,CUDA (ኩዳ),,NVIDIA parallel computing platform,Ch15,Ch15,p.41,Approved,TERM-058,4,VERIFIED
+TPU (Tensor Processing Unit),ቲፒዩ (TPU — ቴንሰር ፕሮሰሲንግ ዩኒት),,Google specialized AI accelerator,Ch15,Ch15,p.42,Approved,TERM-059,2,VERIFIED
+Common Sense,የጋራ አእምሮ / ኮመን ሴንስ,,Everyday intuitive world knowledge,TOC,TOC;PartXI;Ch35,p.4;p.93;p.94;p.95,Approved,TERM-060,28,VERIFIED
+Embodied Cognition,በአካል የተደገፈ እውቀት (Embodied Cognition),,Body-grounded intelligence theory,Ch35,Ch35,p.95,Approved,TERM-061,4,VERIFIED
+Qualia,ኳሊያ (Qualia — የውስጥ ስሜታዊ ልምድ),,Subjective conscious experience,Ch21,Ch21,p.62,Approved,TERM-062,2,VERIFIED
+Chinese Room,የቻይንኛ ክፍል (Chinese Room) መከራከሪያ,,John Searle's thought experiment,Ch21,Ch21,p.63,Approved,TERM-063,2,VERIFIED
+Least Mean Squares (LMS),ሊስት ሚን ስኩዌርስ (LMS) አልጎሪዝም,,Widrow-Hoff delta optimization rule,Ch07,Ch07;Glossary,p.16;p.100,Approved,TERM-064,5,VERIFIED

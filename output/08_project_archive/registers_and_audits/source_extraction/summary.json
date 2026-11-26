@@ -1,0 +1,1139 @@
+{
+  "file": "Neural_Symphony.pdf",
+  "sizeBytes": 16652598,
+  "sha256": "8beea3a8a9ff70095e636011991414088c6461ff281a6f14cb7d9940a1942c71",
+  "numPages": 101,
+  "totalWords": 33911,
+  "totalChars": 228820,
+  "metadata": {
+    "info": {
+      "PDFFormatVersion": "1.7",
+      "Language": "en",
+      "EncryptFilterName": null,
+      "IsLinearized": false,
+      "IsAcroFormPresent": false,
+      "IsXFAPresent": false,
+      "IsCollectionPresent": false,
+      "IsSignaturesPresent": false,
+      "Producer": "iLovePDF",
+      "ModDate": "D:20261126105830Z"
+    },
+    "metadata": null
+  },
+  "pageLabels": null,
+  "outline": [
+    {
+      "action": null,
+      "dest": [
+        {
+          "num": 4,
+          "gen": 0
+        },
+        {
+          "name": "Fit"
+        }
+      ],
+      "url": null,
+      "title": "a0fe5fe3de2475bcfdf9d25ead06b321f51a9ebd28ba3fc52e96cf5dc6cb59c5.pdf",
+      "color": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "count": 48,
+      "bold": false,
+      "italic": false,
+      "items": [
+        {
+          "action": null,
+          "dest": [
+            {
+              "num": 4,
+              "gen": 0
+            },
+            {
+              "name": "Fit"
+            }
+          ],
+          "url": null,
+          "title": "17875ee25546befac944b37584901faa3fb6047bd3f6b70649018f0bfe98fddc.pdf",
+          "color": {
+            "0": 0,
+            "1": 0,
+            "2": 0
+          },
+          "count": 23,
+          "bold": false,
+          "italic": false,
+          "items": [
+            {
+              "action": null,
+              "dest": null,
+              "url": null,
+              "title": "b05b7b87acf0fde26d3341ee0c1a354e70b272f7f21a2667637d5697c4bf8db3.pdf",
+              "color": {
+                "0": 0,
+                "1": 0,
+                "2": 0
+              },
+              "count": 22,
+              "bold": false,
+              "italic": false,
+              "items": [
+                {
+                  "action": null,
+                  "dest": [
+                    {
+                      "num": 21,
+                      "gen": 0
+                    },
+                    {
+                      "name": "Fit"
+                    }
+                  ],
+                  "url": null,
+                  "title": "d214742126d430996e4496d335ca7daa78ef536412f971c188ec0f0fefe245a2.pdf",
+                  "color": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0
+                  },
+                  "count": 10,
+                  "bold": false,
+                  "italic": false,
+                  "items": [
+                    {
+                      "action": null,
+                      "dest": null,
+                      "url": null,
+                      "title": "3fbbe30eb08c04ece378727d3933e32bcdfffeb9bf410b799fb26c091a8302d1.pdf",
+                      "color": {
+                        "0": 0,
+                        "1": 0,
+                        "2": 0
+                      },
+                      "count": 2,
+                      "bold": false,
+                      "italic": false,
+                      "items": [
+                        {
+                          "action": null,
+                          "dest": [
+                            {
+                              "num": 21,
+                              "gen": 0
+                            },
+                            {
+                              "name": "Fit"
+                            }
+                          ],
+                          "url": null,
+                          "title": "190bce5ef72bed71f9478b56a90887a4b7d600073de2b064d59754ce0509cb0e.pdf",
+                          "color": {
+                            "0": 0,
+                            "1": 0,
+                            "2": 0
+                          },
+                          "bold": false,
+                          "italic": false,
+                          "items": []
+                        },
+                        {
+                          "action": null,
+                          "dest": [
+                            {
+                              "num": 104,
+                              "gen": 0
+                            },
+                            {
+                              "name": "Fit"
+                            }
+                          ],
+                          "url": null,
+                          "title": "190bce5ef72bed71f9478b56a90887a4b7d600073de2b064d59754ce0509cb0e.pdf",
+                          "color": {
+                            "0": 0,
+                            "1": 0,
+                            "2": 0
+                          },
+                          "bold": false,
+                          "italic": false,
+                          "items": []
+                        }
+                      ]
+                    },
+                    {
+                      "action": null,
+                      "dest": [
+                        {
+                          "num": 21,
+                          "gen": 0
+                        },
+                        {
+                          "name": "Fit"
+                        }
+                      ],
+                      "url": null,
+                      "title": "3fbbe30eb08c04ece378727d3933e32bcdfffeb9bf410b799fb26c091a8302d1.pdf",
+                      "color": {
+                        "0": 0,
+                        "1": 0,
+                        "2": 0
+                      },
+                      "count": 2,
+                      "bold": false,
+                      "italic": false,
+                      "items": [
+                        {
+                          "action": null,
+                          "dest": [
+                            {
+                              "num": 21,
+                              "gen": 0
+                            },
+                            {
+                              "name": "Fit"
+                            }
+                          ],
+                          "url": null,
+                          "title": "190bce5ef72bed71f9478b56a90887a4b7d600073de2b064d59754ce0509cb0e.pdf",
+                          "color": {
+                            "0": 0,
+                            "1": 0,
+                            "2": 0
+                          },
+                          "bold": false,
+                          "italic": false,
+                          "items": []
+                        },
+                        {
+                          "action": null,
+                          "dest": [
+                            {
+                              "num": 104,
+                              "gen": 0
+                            },
+                            {
+                              "name": "Fit"
+                            }
+                          ],
+                          "url": null,
+                          "title": "190bce5ef72bed71f9478b56a90887a4b7d600073de2b064d59754ce0509cb0e.pdf",
+                          "color": {
+                            "0": 0,
+                            "1": 0,
+                            "2": 0
+                          },
+                          "bold": false,
+                          "italic": false,
+                          "items": []
+                        }
+                      ]
+                    },
+                    {
+                      "action": null,
+                      "dest": [
+                        {
+                          "num": 103,
+                          "gen": 0
+                        },
+                        {
+                          "name": "Fit"
+                        }
+                      ],
+                      "url": null,
+                      "title": "3fbbe30eb08c04ece378727d3933e32bcdfffeb9bf410b799fb26c091a8302d1.pdf",
+                      "color": {
+                        "0": 0,
+                        "1": 0,
+                        "2": 0
+                      },
+                      "bold": false,
+                      "italic": false,
+                      "items": []
+                    },
+                    {
+                      "action": null,
+                      "dest": [
+                        {
+                          "num": 104,
+                          "gen": 0
+                        },
+                        {
+                          "name": "Fit"
+                        }
+                      ],
+                      "url": null,
+                      "title": "3fbbe30eb08c04ece378727d3933e32bcdfffeb9bf410b799fb26c091a8302d1.pdf",
+                      "color": {
+                        "0": 0,
+                        "1": 0,
+                        "2": 0
+                      },
+                      "count": 2,
+                      "bold": false,
+                      "italic": false,
+                      "items": [
+                        {
+                          "action": null,
+                          "dest": [
+                            {
+                              "num": 21,
+                              "gen": 0
+                            },
+                            {
+                              "name": "Fit"
+                            }
+                          ],
+                          "url": null,
+                          "title": "190bce5ef72bed71f9478b56a90887a4b7d600073de2b064d59754ce0509cb0e.pdf",
+                          "color": {
+                            "0": 0,
+                            "1": 0,
+                            "2": 0
+                          },
+                          "bold": false,
+                          "italic": false,
+                          "items": []
+                        },
+                        {
+                          "action": null,
+                          "dest": [
+                            {
+                              "num": 104,
+                              "gen": 0
+                            },
+                            {
+                              "name": "Fit"
+                            }
+                          ],
+                          "url": null,
+                          "title": "190bce5ef72bed71f9478b56a90887a4b7d600073de2b064d59754ce0509cb0e.pdf",
+                          "color": {
+                            "0": 0,
+                            "1": 0,
+                            "2": 0
+                          },
+                          "bold": false,
+                          "italic": false,
+                          "items": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "action": null,
+                  "dest": [
+                    {
+                      "num": 65,
+                      "gen": 0
+                    },
+                    {
+                      "name": "Fit"
+                    }
+                  ],
+                  "url": null,
+                  "title": "d214742126d430996e4496d335ca7daa78ef536412f971c188ec0f0fefe245a2.pdf",
+                  "color": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0
+                  },
+                  "count": 10,
+                  "bold": false,
+                  "italic": false,
+                  "items": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "action": null,
+          "dest": [
+            {
+              "num": 9,
+              "gen": 0
+            },
+            {
+              "name": "Fit"
+            }
+          ],
+          "url": null,
+          "title": "17875ee25546befac944b37584901faa3fb6047bd3f6b70649018f0bfe98fddc.pdf",
+          "color": {
+            "0": 0,
+            "1": 0,
+            "2": 0
+          },
+          "count": 23,
+          "bold": false,
+          "italic": false,
+          "items": [
+            {
+              "action": null,
+              "dest": null,
+              "url": null,
+              "title": "b05b7b87acf0fde26d3341ee0c1a354e70b272f7f21a2667637d5697c4bf8db3.pdf",
+              "color": {
+                "0": 0,
+                "1": 0,
+                "2": 0
+              },
+              "count": 22,
+              "bold": false,
+              "italic": false,
+              "items": [
+                {
+                  "action": null,
+                  "dest": [
+                    {
+                      "num": 21,
+                      "gen": 0
+                    },
+                    {
+                      "name": "Fit"
+                    }
+                  ],
+                  "url": null,
+                  "title": "d214742126d430996e4496d335ca7daa78ef536412f971c188ec0f0fefe245a2.pdf",
+                  "color": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0
+                  },
+                  "count": 10,
+                  "bold": false,
+                  "italic": false,
+                  "items": []
+                },
+                {
+                  "action": null,
+                  "dest": [
+                    {
+                      "num": 65,
+                      "gen": 0
+                    },
+                    {
+                      "name": "Fit"
+                    }
+                  ],
+                  "url": null,
+                  "title": "d214742126d430996e4496d335ca7daa78ef536412f971c188ec0f0fefe245a2.pdf",
+                  "color": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0
+                  },
+                  "count": 10,
+                  "bold": false,
+                  "italic": false,
+                  "items": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action": null,
+      "dest": [
+        {
+          "num": 9,
+          "gen": 0
+        },
+        {
+          "name": "Fit"
+        }
+      ],
+      "url": null,
+      "title": "a0fe5fe3de2475bcfdf9d25ead06b321f51a9ebd28ba3fc52e96cf5dc6cb59c5.pdf",
+      "color": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "count": 48,
+      "bold": false,
+      "italic": false,
+      "items": [
+        {
+          "action": null,
+          "dest": [
+            {
+              "num": 4,
+              "gen": 0
+            },
+            {
+              "name": "Fit"
+            }
+          ],
+          "url": null,
+          "title": "17875ee25546befac944b37584901faa3fb6047bd3f6b70649018f0bfe98fddc.pdf",
+          "color": {
+            "0": 0,
+            "1": 0,
+            "2": 0
+          },
+          "count": 23,
+          "bold": false,
+          "italic": false,
+          "items": []
+        },
+        {
+          "action": null,
+          "dest": [
+            {
+              "num": 9,
+              "gen": 0
+            },
+            {
+              "name": "Fit"
+            }
+          ],
+          "url": null,
+          "title": "17875ee25546befac944b37584901faa3fb6047bd3f6b70649018f0bfe98fddc.pdf",
+          "color": {
+            "0": 0,
+            "1": 0,
+            "2": 0
+          },
+          "count": 23,
+          "bold": false,
+          "italic": false,
+          "items": []
+        }
+      ]
+    },
+    {
+      "action": null,
+      "dest": [
+        {
+          "num": 8,
+          "gen": 0
+        },
+        {
+          "name": "Fit"
+        }
+      ],
+      "url": null,
+      "title": "a0fe5fe3de2475bcfdf9d25ead06b321f51a9ebd28ba3fc52e96cf5dc6cb59c5.pdf",
+      "color": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "bold": false,
+      "italic": false,
+      "items": []
+    },
+    {
+      "action": null,
+      "dest": null,
+      "url": null,
+      "title": "a0fe5fe3de2475bcfdf9d25ead06b321f51a9ebd28ba3fc52e96cf5dc6cb59c5.pdf",
+      "color": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "count": 4,
+      "bold": false,
+      "italic": false,
+      "items": [
+        {
+          "action": null,
+          "dest": null,
+          "url": null,
+          "title": "17875ee25546befac944b37584901faa3fb6047bd3f6b70649018f0bfe98fddc.pdf",
+          "color": {
+            "0": 0,
+            "1": 0,
+            "2": 0
+          },
+          "count": 1,
+          "bold": false,
+          "italic": false,
+          "items": [
+            {
+              "action": null,
+              "dest": [
+                {
+                  "num": 5,
+                  "gen": 0
+                },
+                {
+                  "name": "Fit"
+                }
+              ],
+              "url": null,
+              "title": "b05b7b87acf0fde26d3341ee0c1a354e70b272f7f21a2667637d5697c4bf8db3.pdf",
+              "color": {
+                "0": 0,
+                "1": 0,
+                "2": 0
+              },
+              "bold": false,
+              "italic": false,
+              "items": []
+            }
+          ]
+        },
+        {
+          "action": null,
+          "dest": null,
+          "url": null,
+          "title": "17875ee25546befac944b37584901faa3fb6047bd3f6b70649018f0bfe98fddc.pdf",
+          "color": {
+            "0": 0,
+            "1": 0,
+            "2": 0
+          },
+          "count": 1,
+          "bold": false,
+          "italic": false,
+          "items": [
+            {
+              "action": null,
+              "dest": [
+                {
+                  "num": 5,
+                  "gen": 0
+                },
+                {
+                  "name": "Fit"
+                }
+              ],
+              "url": null,
+              "title": "b05b7b87acf0fde26d3341ee0c1a354e70b272f7f21a2667637d5697c4bf8db3.pdf",
+              "color": {
+                "0": 0,
+                "1": 0,
+                "2": 0
+              },
+              "bold": false,
+              "italic": false,
+              "items": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pagesWithImages": [
+    {
+      "pdfPage": 1,
+      "imageOps": 3,
+      "wordCount": 13
+    },
+    {
+      "pdfPage": 2,
+      "imageOps": 1,
+      "wordCount": 83
+    },
+    {
+      "pdfPage": 3,
+      "imageOps": 1,
+      "wordCount": 30
+    },
+    {
+      "pdfPage": 4,
+      "imageOps": 1,
+      "wordCount": 460
+    },
+    {
+      "pdfPage": 5,
+      "imageOps": 1,
+      "wordCount": 126
+    },
+    {
+      "pdfPage": 6,
+      "imageOps": 3,
+      "wordCount": 445
+    },
+    {
+      "pdfPage": 7,
+      "imageOps": 3,
+      "wordCount": 50
+    },
+    {
+      "pdfPage": 8,
+      "imageOps": 5,
+      "wordCount": 651
+    },
+    {
+      "pdfPage": 9,
+      "imageOps": 7,
+      "wordCount": 826
+    },
+    {
+      "pdfPage": 10,
+      "imageOps": 3,
+      "wordCount": 56
+    },
+    {
+      "pdfPage": 11,
+      "imageOps": 5,
+      "wordCount": 920
+    },
+    {
+      "pdfPage": 12,
+      "imageOps": 5,
+      "wordCount": 1122
+    },
+    {
+      "pdfPage": 13,
+      "imageOps": 7,
+      "wordCount": 1227
+    },
+    {
+      "pdfPage": 14,
+      "imageOps": 3,
+      "wordCount": 42
+    },
+    {
+      "pdfPage": 15,
+      "imageOps": 7,
+      "wordCount": 1152
+    },
+    {
+      "pdfPage": 16,
+      "imageOps": 7,
+      "wordCount": 947
+    },
+    {
+      "pdfPage": 17,
+      "imageOps": 3,
+      "wordCount": 49
+    },
+    {
+      "pdfPage": 18,
+      "imageOps": 3,
+      "wordCount": 339
+    },
+    {
+      "pdfPage": 19,
+      "imageOps": 3,
+      "wordCount": 306
+    },
+    {
+      "pdfPage": 20,
+      "imageOps": 3,
+      "wordCount": 320
+    },
+    {
+      "pdfPage": 21,
+      "imageOps": 3,
+      "wordCount": 36
+    },
+    {
+      "pdfPage": 22,
+      "imageOps": 3,
+      "wordCount": 280
+    },
+    {
+      "pdfPage": 23,
+      "imageOps": 3,
+      "wordCount": 292
+    },
+    {
+      "pdfPage": 24,
+      "imageOps": 3,
+      "wordCount": 357
+    },
+    {
+      "pdfPage": 25,
+      "imageOps": 3,
+      "wordCount": 292
+    },
+    {
+      "pdfPage": 26,
+      "imageOps": 3,
+      "wordCount": 321
+    },
+    {
+      "pdfPage": 27,
+      "imageOps": 3,
+      "wordCount": 324
+    },
+    {
+      "pdfPage": 28,
+      "imageOps": 3,
+      "wordCount": 94
+    },
+    {
+      "pdfPage": 29,
+      "imageOps": 3,
+      "wordCount": 265
+    },
+    {
+      "pdfPage": 30,
+      "imageOps": 3,
+      "wordCount": 345
+    },
+    {
+      "pdfPage": 31,
+      "imageOps": 3,
+      "wordCount": 377
+    },
+    {
+      "pdfPage": 32,
+      "imageOps": 3,
+      "wordCount": 309
+    },
+    {
+      "pdfPage": 33,
+      "imageOps": 3,
+      "wordCount": 336
+    },
+    {
+      "pdfPage": 34,
+      "imageOps": 3,
+      "wordCount": 359
+    },
+    {
+      "pdfPage": 35,
+      "imageOps": 3,
+      "wordCount": 305
+    },
+    {
+      "pdfPage": 36,
+      "imageOps": 3,
+      "wordCount": 337
+    },
+    {
+      "pdfPage": 37,
+      "imageOps": 3,
+      "wordCount": 302
+    },
+    {
+      "pdfPage": 38,
+      "imageOps": 3,
+      "wordCount": 311
+    },
+    {
+      "pdfPage": 39,
+      "imageOps": 3,
+      "wordCount": 373
+    },
+    {
+      "pdfPage": 40,
+      "imageOps": 3,
+      "wordCount": 290
+    },
+    {
+      "pdfPage": 41,
+      "imageOps": 3,
+      "wordCount": 344
+    },
+    {
+      "pdfPage": 42,
+      "imageOps": 3,
+      "wordCount": 378
+    },
+    {
+      "pdfPage": 43,
+      "imageOps": 3,
+      "wordCount": 291
+    },
+    {
+      "pdfPage": 44,
+      "imageOps": 3,
+      "wordCount": 359
+    },
+    {
+      "pdfPage": 45,
+      "imageOps": 3,
+      "wordCount": 389
+    },
+    {
+      "pdfPage": 46,
+      "imageOps": 3,
+      "wordCount": 370
+    },
+    {
+      "pdfPage": 47,
+      "imageOps": 3,
+      "wordCount": 354
+    },
+    {
+      "pdfPage": 48,
+      "imageOps": 3,
+      "wordCount": 402
+    },
+    {
+      "pdfPage": 49,
+      "imageOps": 3,
+      "wordCount": 72
+    },
+    {
+      "pdfPage": 50,
+      "imageOps": 3,
+      "wordCount": 304
+    },
+    {
+      "pdfPage": 51,
+      "imageOps": 3,
+      "wordCount": 358
+    },
+    {
+      "pdfPage": 52,
+      "imageOps": 3,
+      "wordCount": 75
+    },
+    {
+      "pdfPage": 53,
+      "imageOps": 3,
+      "wordCount": 50
+    },
+    {
+      "pdfPage": 54,
+      "imageOps": 3,
+      "wordCount": 357
+    },
+    {
+      "pdfPage": 55,
+      "imageOps": 1,
+      "wordCount": 225
+    },
+    {
+      "pdfPage": 56,
+      "imageOps": 3,
+      "wordCount": 251
+    },
+    {
+      "pdfPage": 57,
+      "imageOps": 3,
+      "wordCount": 350
+    },
+    {
+      "pdfPage": 58,
+      "imageOps": 3,
+      "wordCount": 414
+    },
+    {
+      "pdfPage": 59,
+      "imageOps": 3,
+      "wordCount": 329
+    },
+    {
+      "pdfPage": 60,
+      "imageOps": 3,
+      "wordCount": 347
+    },
+    {
+      "pdfPage": 61,
+      "imageOps": 3,
+      "wordCount": 472
+    },
+    {
+      "pdfPage": 62,
+      "imageOps": 3,
+      "wordCount": 348
+    },
+    {
+      "pdfPage": 63,
+      "imageOps": 3,
+      "wordCount": 326
+    },
+    {
+      "pdfPage": 64,
+      "imageOps": 3,
+      "wordCount": 296
+    },
+    {
+      "pdfPage": 65,
+      "imageOps": 3,
+      "wordCount": 313
+    },
+    {
+      "pdfPage": 66,
+      "imageOps": 3,
+      "wordCount": 322
+    },
+    {
+      "pdfPage": 67,
+      "imageOps": 3,
+      "wordCount": 303
+    },
+    {
+      "pdfPage": 68,
+      "imageOps": 3,
+      "wordCount": 291
+    },
+    {
+      "pdfPage": 69,
+      "imageOps": 3,
+      "wordCount": 308
+    },
+    {
+      "pdfPage": 70,
+      "imageOps": 3,
+      "wordCount": 291
+    },
+    {
+      "pdfPage": 71,
+      "imageOps": 3,
+      "wordCount": 318
+    },
+    {
+      "pdfPage": 72,
+      "imageOps": 3,
+      "wordCount": 330
+    },
+    {
+      "pdfPage": 73,
+      "imageOps": 3,
+      "wordCount": 292
+    },
+    {
+      "pdfPage": 74,
+      "imageOps": 3,
+      "wordCount": 320
+    },
+    {
+      "pdfPage": 75,
+      "imageOps": 3,
+      "wordCount": 296
+    },
+    {
+      "pdfPage": 76,
+      "imageOps": 3,
+      "wordCount": 309
+    },
+    {
+      "pdfPage": 77,
+      "imageOps": 3,
+      "wordCount": 322
+    },
+    {
+      "pdfPage": 78,
+      "imageOps": 3,
+      "wordCount": 341
+    },
+    {
+      "pdfPage": 79,
+      "imageOps": 3,
+      "wordCount": 327
+    },
+    {
+      "pdfPage": 80,
+      "imageOps": 3,
+      "wordCount": 319
+    },
+    {
+      "pdfPage": 81,
+      "imageOps": 3,
+      "wordCount": 316
+    },
+    {
+      "pdfPage": 82,
+      "imageOps": 3,
+      "wordCount": 299
+    },
+    {
+      "pdfPage": 83,
+      "imageOps": 3,
+      "wordCount": 320
+    },
+    {
+      "pdfPage": 84,
+      "imageOps": 3,
+      "wordCount": 56
+    },
+    {
+      "pdfPage": 85,
+      "imageOps": 3,
+      "wordCount": 289
+    },
+    {
+      "pdfPage": 86,
+      "imageOps": 3,
+      "wordCount": 300
+    },
+    {
+      "pdfPage": 87,
+      "imageOps": 3,
+      "wordCount": 311
+    },
+    {
+      "pdfPage": 88,
+      "imageOps": 3,
+      "wordCount": 309
+    },
+    {
+      "pdfPage": 89,
+      "imageOps": 3,
+      "wordCount": 325
+    },
+    {
+      "pdfPage": 90,
+      "imageOps": 3,
+      "wordCount": 328
+    },
+    {
+      "pdfPage": 91,
+      "imageOps": 3,
+      "wordCount": 325
+    },
+    {
+      "pdfPage": 92,
+      "imageOps": 3,
+      "wordCount": 327
+    },
+    {
+      "pdfPage": 93,
+      "imageOps": 3,
+      "wordCount": 52
+    },
+    {
+      "pdfPage": 94,
+      "imageOps": 3,
+      "wordCount": 333
+    },
+    {
+      "pdfPage": 95,
+      "imageOps": 3,
+      "wordCount": 363
+    },
+    {
+      "pdfPage": 96,
+      "imageOps": 3,
+      "wordCount": 318
+    },
+    {
+      "pdfPage": 97,
+      "imageOps": 3,
+      "wordCount": 327
+    },
+    {
+      "pdfPage": 98,
+      "imageOps": 3,
+      "wordCount": 349
+    },
+    {
+      "pdfPage": 99,
+      "imageOps": 3,
+      "wordCount": 331
+    },
+    {
+      "pdfPage": 100,
+      "imageOps": 1,
+      "wordCount": 536
+    },
+    {
+      "pdfPage": 101,
+      "imageOps": 1,
+      "wordCount": 265
+    }
+  ],
+  "lowTextPages": [
+    {
+      "pdfPage": 1,
+      "wordCount": 13,
+      "imageOps": 3
+    }
+  ]
+}

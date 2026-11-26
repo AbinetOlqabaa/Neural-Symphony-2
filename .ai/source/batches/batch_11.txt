@@ -1,0 +1,187 @@
+
+=== UNIT bm01_glossary | Glossary | pdf:100 | printed:467 | words:536 ===
+[bm01_glossary_s001] (p100, heading): Glossary
+[bm01_glossary_s002] (p100, body): Key terms and concepts from the journey through deep learning's history and development
+[bm01_glossary_s003] (p100, bullet): A
+[bm01_glossary_s004] (p100, body): Adaline (Adaptive Linear Neuron)
+[bm01_glossary_s005] (p100, body): An early neural network developed by Bernard Widrow and Marcian Hoff in 1960 that produced continuous analog outputs rather than binary decisions, using the Least Mean Squares (LMS) algorithm for learning.
+[bm01_glossary_s006] (p100, body): Artificial Intelligence (AI)
+[bm01_glossary_s007] (p100, body): The field of computer science dedicated to creating systems that can perform tasks that typically require human intelligence, such as visual perception, speech recognition, decision-making, and language translation.
+[bm01_glossary_s008] (p100, bullet): B
+[bm01_glossary_s009] (p100, body): Backpropagation
+[bm01_glossary_s010] (p100, body): An algorithm for training neural networks by calculating the gradient of the loss function with respect to each weight through the chain rule, allowing error signals to flow backward through the network.
+[bm01_glossary_s011] (p100, body): Boolean Algebra
+[bm01_glossary_s012] (p100, body): A mathematical system developed by George Boole that represents logical operations using algebraic notation, forming the foundation of digital logic and modern computing.
+[bm01_glossary_s013] (p100, bullet): C
+[bm01_glossary_s014] (p100, body): Calculus Ratiocinator
+[bm01_glossary_s015] (p100, body): A conceptual universal logical engine envisioned by Gottfried Wilhelm Leibniz that could calculate truth and resolve philosophical disputes through computation.
+[bm01_glossary_s016] (p100, body): Cybernetics
+[bm01_glossary_s017] (p100, body): The interdisciplinary study of control and communication in animals and machines, founded by Norbert Wiener, focusing on feedback loops and information processing.
+[bm01_glossary_s018] (p100, bullet): D
+[bm01_glossary_s019] (p100, body): Deep Learning
+[bm01_glossary_s020] (p100, body): A subfield of machine learning based on artificial neural networks with multiple layers (deep architectures), capable of learning hierarchical representations of data.
+[bm01_glossary_s021] (p100, body): Dropout
+[bm01_glossary_s022] (p100, body): A regularization technique for neural networks that randomly deactivates neurons during training to prevent overfitting and improve generalization.
+[bm01_glossary_s023] (p100, bullet): F
+[bm01_glossary_s024] (p100, body): Feedback Loop
+[bm01_glossary_s025] (p100, body): A fundamental concept in cybernetics where the output of a system is fed back as input, allowing the system to adjust its behavior based on its performance.
+[bm01_glossary_s026] (p100, bullet): G
+[bm01_glossary_s027] (p100, body): GPU (Graphics Processing Unit)
+[bm01_glossary_s028] (p100, body): Specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images for display, but also highly effective for the parallel computations required in deep learning.
+[bm01_glossary_s029] (p100, bullet): H
+[bm01_glossary_s030] (p100, body): Hebbian Learning
+[bm01_glossary_s031] (p100, body): A learning principle based on Donald Hebb's theory that "neurons that fire together, wire together," describing how synaptic connections between neurons strengthen when they are activated simultaneously.
+[bm01_glossary_s032] (p100, bullet): M
+[bm01_glossary_s033] (p100, body): McCulloch-Pitts Neuron
+[bm01_glossary_s034] (p100, body): The first mathematical model of a neural network, developed by Warren McCulloch and Walter Pitts in 1943, representing neurons as simple threshold logic units.
+[bm01_glossary_s035] (p100, body): Multi-Layer Perceptron (MLP)
+[bm01_glossary_s036] (p100, body): A feedforward neural network with one or more hidden layers between the input and output layers, capable of learning complex patterns through backpropagation.
+[bm01_glossary_s037] (p100, bullet): P
+[bm01_glossary_s038] (p100, body): Perceptron
+[bm01_glossary_s039] (p100, body): The first physical neural network machine, created by Frank Rosenblatt in 1958, designed to recognize visual patterns and learn from experience through weight adjustments.
+[bm01_glossary_s040] (p100, bullet): R
+[bm01_glossary_s041] (p100, body): ReLU (Rectified Linear Unit)
+[bm01_glossary_s042] (p100, body): An activation function defined as f(x) = max(0, x), which helped solve the vanishing gradient problem and enabled the training of deeper neural networks.
+[bm01_glossary_s043] (p100, body): Regularization
+[bm01_glossary_s044] (p100, body): Techniques used to prevent overfitting in machine learning models by adding constraints or penalties to the learning process, such as L1/L2 regularization, dropout, and batch normalization.
+[bm01_glossary_s045] (p100, bullet): T
+[bm01_glossary_s046] (p100, body): Turing Machine
+[bm01_glossary_s047] (p100, body): A mathematical model of computation devised by Alan Turing, defining an abstract machine that manipulates symbols on a strip of tape according to a table of rules, forming the foundation of theoretical computer science.
+[bm01_glossary_s048] (p100, body): Turing Test
+[bm01_glossary_s049] (p100, body): A test of a machine's ability to exhibit intelligent behavior equivalent to, or indistinguishable from, that of a human, proposed by Alan Turing in 1950.
+
+=== UNIT bm02_index | Index | pdf:101 | printed:489 | words:265 ===
+[bm02_index_s001] (p101, heading): Index
+[bm02_index_s002] (p101, body): Key topics, names, and concepts from the neural symphony
+[bm02_index_s003] (p101, bullet): A
+[bm02_index_s004] (p101, body): Adaline 79, 467
+[bm02_index_s005] (p101, body): Analog Brains 79
+[bm02_index_s006] (p101, body): Ancient Whispers 3
+[bm02_index_s007] (p101, body): Artificial Intelligence 93, 467
+[bm02_index_s008] (p101, body): Aristotle 3
+[bm02_index_s009] (p101, body): Augustine 3
+[bm02_index_s010] (p101, bullet): B
+[bm02_index_s011] (p101, body): Backpropagation 107, 467
+[bm02_index_s012] (p101, body): Babbage, Charles 15
+[bm02_index_s013] (p101, body): Bengio, Yoshua 119, 133
+[bm02_index_s014] (p101, body): Boolean Algebra 15, 467
+[bm02_index_s015] (p101, body): Boole, George 15
+[bm02_index_s016] (p101, bullet): C
+[bm02_index_s017] (p101, body): Calculus Ratiocinator 15, 467
+[bm02_index_s018] (p101, body): Clockwork Mind 15
+[bm02_index_s019] (p101, body): Connectionism 121
+[bm02_index_s020] (p101, body): Cybernetics 53, 467
+[bm02_index_s021] (p101, bullet): D
+[bm02_index_s022] (p101, body): Deep Architectures 131
+[bm02_index_s023] (p101, body): Deep Learning 133, 467
+[bm02_index_s024] (p101, body): Descartes, René 3
+[bm02_index_s025] (p101, body): Dropout 169, 467
+[bm02_index_s026] (p101, bullet): E
+[bm02_index_s027] (p101, body): Early Neural Networks 65
+[bm02_index_s028] (p101, body): Enlightenment 15
+[bm02_index_s029] (p101, body): Energy-Based Models 329
+[bm02_index_s030] (p101, bullet): F
+[bm02_index_s031] (p101, body): Feedback 53, 467
+[bm02_index_s032] (p101, body): First AI Winter 91, 93
+[bm02_index_s033] (p101, body): Forms (Platonic) 3
+[bm02_index_s034] (p101, bullet): G
+[bm02_index_s035] (p101, body): GPU 181, 467
+[bm02_index_s036] (p101, body): Gradient Descent 269
+[bm02_index_s037] (p101, body): Greek Philosophy 3
+[bm02_index_s038] (p101, bullet): H
+[bm02_index_s039] (p101, body): Hebb, Donald 41, 467
+[bm02_index_s040] (p101, body): Hebbian Learning 41, 467
+[bm02_index_s041] (p101, body): Hinton, Geoffrey 93, 107, 133
+[bm02_index_s042] (p101, body): Hoff, Marcian 79
+[bm02_index_s043] (p101, body): Human Learning 41
+[bm02_index_s044] (p101, bullet): L
+[bm02_index_s045] (p101, body): Laws of Thought 15
+[bm02_index_s046] (p101, body): LeCun, Yann 119, 133
+[bm02_index_s047] (p101, body): Leibniz, Gottfried Wilhelm 15, 467
+[bm02_index_s048] (p101, body): Lighthill Report 93
+[bm02_index_s049] (p101, body): Lovelace, Ada 15
+[bm02_index_s050] (p101, bullet): M
+[bm02_index_s051] (p101, body): McCulloch, Warren 29, 467
+[bm02_index_s052] (p101, body): McCulloch-Pitts Neuron 29, 467
+[bm02_index_s053] (p101, body): Mind-Machine Romance 27, 53
+[bm02_index_s054] (p101, body): Minsky, Marvin 93
+[bm02_index_s055] (p101, body): Multi-Layer Perceptron 119, 467
+[bm02_index_s056] (p101, bullet): N
+[bm02_index_s057] (p101, body): Neural Symphony xi
+[bm02_index_s058] (p101, body): Neural Networks 29, 65, 131
+[bm02_index_s059] (p101, body): Neurons 29, 41
+[bm02_index_s060] (p101, body): Norbert Wiener 53
+[bm02_index_s061] (p101, bullet): P
+[bm02_index_s062] (p101, body): Papert, Seymour 93
+[bm02_index_s063] (p101, body): Perceptron 67, 93, 467
+[bm02_index_s064] (p101, body): Pitts, Walter 29, 467
+[bm02_index_s065] (p101, body): Plato 3
+[bm02_index_s066] (p101, body): Philosophical Musings 255
+[bm02_index_s067] (p101, bullet): R
+[bm02_index_s068] (p101, body): ReLU 157, 467
+[bm02_index_s069] (p101, body): Regularization 169, 293, 467
+[bm02_index_s070] (p101, body): Revival 105
+[bm02_index_s071] (p101, body): Rosenblatt, Frank 67
+[bm02_index_s072] (p101, body): Rumelhart, David 107, 121
+[bm02_index_s073] (p101, bullet): S
+[bm02_index_s074] (p101, body): Self-Supervised Learning 379
+[bm02_index_s075] (p101, body): Seeds of Intelligence 1, 3
+[bm02_index_s076] (p101, body): Symbolic AI 121
+[bm02_index_s077] (p101, bullet): T
+[bm02_index_s078] (p101, body): Turing, Alan 15
+[bm02_index_s079] (p101, body): Turing Machine 15, 467
+[bm02_index_s080] (p101, body): Turing Test 15, 467
+[bm02_index_s081] (p101, bullet): W
+[bm02_index_s082] (p101, body): Widrow, Bernard 79
+[bm02_index_s083] (p101, body): Wiener, Norbert 53
+[bm02_index_s084] (p101, body): Winter 91, 93
+
+=== UNIT var_p52_55_misbound | Source Variant & Misbound Pages (Part VIII Opener Variant, Part XI Opener Variant, Chapter 37 Alternate Opening, Glossary A–D Supplement) | pdf:52,53,54,55 | printed:267,429,455,467 | words:707 ===
+[var_p52_55_misbound_s001] (p52, heading): P A R T V I I I
+[var_p52_55_misbound_s002] (p52, body): Optimization and Training
+[var_p52_55_misbound_s003] (p52, body): The Alchemy of Mind Refinement
+[var_p52_55_misbound_s004] (p52, body): The intricate process of refining neural networks through optimization algorithms
+[var_p52_55_misbound_s005] (p52, heading): Chapter 22: The Art of Gradient Descent — A Journey Down the Slope
+[var_p52_55_misbound_s006] (p52, heading): Chapter 23: The Subtleties of Initialization and Normalization
+[var_p52_55_misbound_s007] (p52, heading): Chapter 24: Regularization — The Poetry of Restraint
+[var_p52_55_misbound_s008] (p52, heading): Chapter 25: The Curse and Blessing of Non-Convexity
+[var_p52_55_misbound_s009] (p52, heading): Chapter 26: The Dance of Hyperparameters
+[var_p52_55_misbound_s010] (p53, heading): P A R T X I
+[var_p52_55_misbound_s011] (p53, body): Toward Intelligence
+[var_p52_55_misbound_s012] (p53, body): The Dream Beyond Calculation
+[var_p52_55_misbound_s013] (p53, body): The horizon of artificial intelligence: reaching beyond calculation toward true understanding
+[var_p52_55_misbound_s014] (p53, heading): Chapter 35: The Long Shadow of Common Sense
+[var_p52_55_misbound_s015] (p53, heading): Chapter 36: The Promise of Self-Supervision
+[var_p52_55_misbound_s016] (p53, heading): Chapter 37: The Next Frontier: General and Robust AI
+[var_p52_55_misbound_s017] (p54, heading): C H A P T E R 3 7
+[var_p52_55_misbound_s018] (p54, body): The Next Frontier: General and Robust AI
+[var_p52_55_misbound_s019] (p54, body): As we stand at the threshold of a new era in artificial intelligence, we find ourselves asking questions that transcend the technical achievements of the past. The deep learning revolution has given us machines that can see, hear, and understand language with remarkable proficiency, but the next frontier
+[var_p52_55_misbound_s020] (p54, body): calls for something more profound: artificial intelligence that is truly general, robust, and capable of reasoning in ways that approach human cognition.
+[var_p52_55_misbound_s021] (p54, bullet): Beyond narrow AI to general intelligence
+[var_p52_55_misbound_s022] (p54, bullet): Building systems that are robust and reliable
+[var_p52_55_misbound_s023] (p54, bullet): The quest for common sense and causal reasoning The current generation of AI systems, for all their impressive capabilities, remains fundamentally narrow. A system trained to play chess cannot write poetry; a language model cannot diagnose diseases; a computer vision system cannot compose music. This specialization stands in stark contrast to human intelligence, which is remarkably general—able to adapt to new tasks, transfer knowledge between domains, and reason about unfamiliar situations.
+[var_p52_55_misbound_s024] (p54, body): The horizon of artificial intelligence: reaching beyond narrow capabilities toward general understanding
+[var_p52_55_misbound_s025] (p54, body): The path toward artificial general intelligence (AGI) is fraught with challenges that go beyond the technical hurdles we've overcome so far. Current deep learning systems require massive amounts of labeled data, struggle with out-of-distribution examples, and lack the ability to reason causally or understand the world in terms of objects and their interactions. These limitations suggest that new paradigms may be needed to achieve true generality.
+[var_p52_55_misbound_s026] (p54, quote): "The next leap in AI will not come from scaling up existing approaches, but from fundamentally new ways of thinking about intelligence. We need systems that can learn with less data, reason about cause and effect, and understand the world in terms of entities and their relationships." — Yoshua Bengio
+[var_p52_55_misbound_s027] (p54, body): One promising direction is the integration of symbolic reasoning with neural networks. While deep learning excels at pattern recognition and statistical learning, symbolic systems excel at logical reasoning and abstraction. Combining these approaches could yield systems that have the best of both worlds—the perceptual abilities of neural networks and the reasoning capabilities of symbolic systems.
+[var_p52_55_misbound_s028] (p55, heading): Glossary
+[var_p52_55_misbound_s029] (p55, body): A
+[var_p52_55_misbound_s030] (p55, body): Activation Function
+[var_p52_55_misbound_s031] (p55, body): A mathematical function applied to the output of a neuron in a neural network, introducing non-linearity into the model. Common activation functions include ReLU, sigmoid, and tanh.
+[var_p52_55_misbound_s032] (p55, body): Artificial General Intelligence (AGI)
+[var_p52_55_misbound_s033] (p55, body): A hypothetical type of artificial intelligence that possesses the ability to understand, learn, and apply knowledge across a wide range of tasks at a human level or beyond.
+[var_p52_55_misbound_s034] (p55, body): B
+[var_p52_55_misbound_s035] (p55, body): Backpropagation
+[var_p52_55_misbound_s036] (p55, body): The algorithm used to train neural networks by calculating the gradient of the loss function with respect to each weight and propagating this error backward through the network.
+[var_p52_55_misbound_s037] (p55, body): Batch Normalization
+[var_p52_55_misbound_s038] (p55, body): A technique used to improve the training of neural networks by normalizing the inputs of each layer to reduce internal covariate shift and accelerate learning.
+[var_p52_55_misbound_s039] (p55, body): C
+[var_p52_55_misbound_s040] (p55, body): Convolutional Neural Network (CNN)
+[var_p52_55_misbound_s041] (p55, body): A class of deep neural networks commonly applied to analyzing visual imagery, designed to automatically and adaptively learn spatial hierarchies of features.
+[var_p52_55_misbound_s042] (p55, body): Cross-Entropy
+[var_p52_55_misbound_s043] (p55, body): A loss function used to measure the difference between two probability distributions, commonly used in classification tasks to evaluate the performance of a model.
+[var_p52_55_misbound_s044] (p55, body): D
+[var_p52_55_misbound_s045] (p55, body): Deep Learning
+[var_p52_55_misbound_s046] (p55, body): A subset of machine learning based on artificial neural networks with representation learning, where multiple layers are used to progressively extract higher-level features from raw input.
+[var_p52_55_misbound_s047] (p55, body): Dropout
+[var_p52_55_misbound_s048] (p55, body): A regularization technique for reducing overfitting in neural networks by preventing complex co-adaptations on training data by randomly dropping units during training.

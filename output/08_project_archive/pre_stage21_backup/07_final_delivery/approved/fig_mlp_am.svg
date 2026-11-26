@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" style="background:#ffffff;font-family:'Noto Sans Ethiopic', 'Noto Serif Ethiopic', sans-serif;">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a5f"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect x="6" y="6" width="748" height="308" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="6" y="6" width="748" height="42" rx="10" fill="#1e3a5f"/>
+  <rect x="6" y="34" width="748" height="14" fill="#1e3a5f"/>
+  <text x="380" y="33" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold">መልቲ-ሌየር ፐርሴፕትሮን (MLP) — የውክልና ተዋረድ</text>
+      <rect x="45" y="72" width="150" height="215" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+      <text x="120" y="95" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e3a5f">ግብዓት ንብርብር</text>
+      <circle cx="120" cy="135" r="16" fill="#3b82f6"/><text x="120" y="140" text-anchor="middle" fill="#fff" font-size="12">x₁</text>
+      <circle cx="120" cy="190" r="16" fill="#3b82f6"/><text x="120" y="195" text-anchor="middle" fill="#fff" font-size="12">x₂</text>
+      <circle cx="120" cy="245" r="16" fill="#3b82f6"/><text x="120" y="250" text-anchor="middle" fill="#fff" font-size="12">x₃</text>
+
+      <rect x="225" y="72" width="310" height="215" rx="8" fill="#ecfdf5" stroke="#6ee7b7"/>
+      <text x="380" y="95" text-anchor="middle" font-size="13" font-weight="bold" fill="#065f46">ድብቅ ንብርብሮች (Hidden Layers + አክቲቬሽን)</text>
+      <circle cx="305" cy="125" r="16" fill="#0f766e"/><text x="305" y="130" text-anchor="middle" fill="#fff" font-size="11">h₁</text>
+      <circle cx="305" cy="170" r="16" fill="#0f766e"/><text x="305" y="175" text-anchor="middle" fill="#fff" font-size="11">h₂</text>
+      <circle cx="305" cy="215" r="16" fill="#0f766e"/><text x="305" y="220" text-anchor="middle" fill="#fff" font-size="11">h₃</text>
+      <circle cx="305" cy="260" r="16" fill="#0f766e"/><text x="305" y="265" text-anchor="middle" fill="#fff" font-size="11">h₄</text>
+
+      <circle cx="455" cy="140" r="16" fill="#047857"/><text x="455" y="145" text-anchor="middle" fill="#fff" font-size="11">h'₁</text>
+      <circle cx="455" cy="192" r="16" fill="#047857"/><text x="455" y="197" text-anchor="middle" fill="#fff" font-size="11">h'₂</text>
+      <circle cx="455" cy="244" r="16" fill="#047857"/><text x="455" y="249" text-anchor="middle" fill="#fff" font-size="11">h'₃</text>
+
+      <rect x="565" y="72" width="150" height="215" rx="8" fill="#f5f3ff" stroke="#c4b5fd"/>
+      <text x="640" y="95" text-anchor="middle" font-size="13" font-weight="bold" fill="#5b21b6">ውጤት ንብርብር</text>
+      <circle cx="640" cy="160" r="18" fill="#6d28d9"/><text x="640" y="165" text-anchor="middle" fill="#fff" font-size="12">ŷ₁</text>
+      <circle cx="640" cy="222" r="18" fill="#6d28d9"/><text x="640" y="227" text-anchor="middle" fill="#fff" font-size="12">ŷ₂</text>
+
+      <line x1="145" y1="190" x2="280" y2="190" stroke="#1e3a5f" stroke-width="2" marker-end="url(#arrow)"/>
+      <line x1="330" y1="190" x2="430" y2="190" stroke="#1e3a5f" stroke-width="2" marker-end="url(#arrow)"/>
+      <line x1="480" y1="190" x2="615" y2="190" stroke="#1e3a5f" stroke-width="2" marker-end="url(#arrow)"/>
+      <text x="380" y="308" text-anchor="middle" font-size="12" fill="#475569">ሁለንተናዊ አቅራቢ (Universal Approximator)፦ ከዝቅተኛ ባህሪያት ወደ ረቂቅ ጽንሰ-ሐሳቦች</text>
+    </svg>

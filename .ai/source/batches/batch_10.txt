@@ -1,0 +1,80 @@
+
+=== UNIT part11 | Part XI: Toward Intelligence — The Dream Beyond Calculation | pdf:93 | printed:429 | words:52 ===
+[part11_s001] (p93, heading): P A R T X I
+[part11_s002] (p93, body): Toward Intelligence
+[part11_s003] (p93, body): The Dream Beyond Calculation
+[part11_s004] (p93, body): Beyond calculation: the quest for true artificial intelligence that understands, reasons, and creates
+[part11_s005] (p93, heading): Chapter 35: The Long Shadow of Common Sense
+[part11_s006] (p93, heading): Chapter 36: The Promise of Self-Supervision
+[part11_s007] (p93, heading): Chapter 37: The Next Frontier: General and Robust AI
+
+=== UNIT ch35 | Chapter 35: The Long Shadow of Common Sense | pdf:94,95 | printed:432 | words:696 ===
+[ch35_s001] (p94, heading): C H A P T E R 3 5
+[ch35_s002] (p94, body): The Long Shadow of Common Sense
+[ch35_s003] (p94, body): In the landscape of artificial intelligence, common sense casts a long shadow —a presence felt more in its absence than in its manifestation. Despite remarkable advances in pattern recognition, language processing, and game playing, AI systems still lack the fundamental understanding of the world that humans take for granted. This gap represents both the greatest challenge and the most promising frontier in the quest for true intelligence.
+[ch35_s004] (p94, bullet): The elusive nature of common sense in AI
+[ch35_s005] (p94, bullet): Intuitive physics and naive psychology
+[ch35_s006] (p94, bullet): The gap between pattern recognition and understanding Common sense is not merely a collection of facts about the world but a way of thinking—an ability to make reasonable inferences, fill in missing information, and apply knowledge flexibly to novel situations. It is the foundation upon which human intelligence is built, allowing us to navigate a world of incomplete information and constant change.
+[ch35_s007] (p94, body): The challenge of common sense: bridging the gap between pattern recognition and true understanding
+[ch35_s008] (p94, body): The difficulty of instilling common sense in AI systems stems from its
+[ch35_s009] (p94, body): distributed nature. Unlike specialized knowledge that can be explicitly encoded, common sense is spread across countless domains, acquired through diverse experiences, and applied in flexible, context-dependent ways. It is the product of a lifetime of learning, reasoning, and interaction with the physical and social world.
+[ch35_s010] (p94, quote): "Common sense is the dark matter of intelligence—we know it's there, we know it constitutes most of what makes us intelligent, yet we struggle to define it, measure it, or replicate it in our machines." — Gary Marcus
+[ch35_s011] (p94, body): Recent approaches to common sense in AI have taken various forms, from large language models that absorb vast amounts of human knowledge to hybrid systems that combine neural networks with symbolic reasoning. Yet despite these advances, true common sense remains elusive—a reminder that intelligence is not merely about processing information but about understanding the world in a way that allows for flexible, adaptive behavior.
+[ch35_s012] (p95, heading): C H A P T E R 3 5
+[ch35_s013] (p95, body): The Long Shadow of Common Sense
+[ch35_s014] (p95, body): The philosophical implications of common sense extend beyond technical challenges to question our fundamental understanding of intelligence itself. If common sense is so difficult to instill in machines, what does this suggest about the nature of human intelligence? Perhaps our own common sense is not merely a collection of facts but an emergent property of our embodied experience in the world.
+[ch35_s015] (p95, bullet): Embodied cognition and the role of physical experience
+[ch35_s016] (p95, bullet): Social learning and cultural knowledge
+[ch35_s017] (p95, bullet): Mental models and causal reasoning The theory of embodied cognition suggests that intelligence cannot be separated from the body that experiences the world. Our common sense understanding is shaped not just by abstract reasoning but by physical interaction—by pushing, pulling, seeing, hearing, and touching. This raises profound questions about whether disembodied AI systems can ever truly develop common sense without some form of embodied experience.
+[ch35_s018] (p95, body): Embodied cognition: the role of physical experience in shaping common sense understanding
+[ch35_s019] (p95, body): Beyond embodiment, common sense is deeply intertwined with social learning. Much of what we consider common sense knowledge is acquired through interaction with others—through conversation, observation, and cultural transmission. This social dimension presents another challenge for AI systems, which typically learn in isolation from the rich social context that shapes human understanding.
+[ch35_s020] (p95, quote): "Common sense is not a thing that can be programmed into a machine; it is a way of being in the world, shaped by embodiment, social interaction, and cultural context. Until we can create AI systems that truly experience the world as we do, common sense will remain a distant dream." — Andy Clark
+[ch35_s021] (p95, body): As we continue to grapple with the challenge of common sense in AI, we are forced to confront the limitations of our current approaches. Perhaps the path forward lies not in bigger models or more data, but in fundamentally new paradigms that better reflect the embodied, social, and experiential nature of human intelligence. The long shadow of common sense reminds us that true intelligence may require more than calculation—it may require a form of being in the world that we have yet to replicate in our machines.
+
+=== UNIT ch36 | Chapter 36: The Promise of Self-Supervision | pdf:96,97 | printed: | words:645 ===
+[ch36_s001] (p96, heading): C H A P T E R 3 6
+[ch36_s002] (p96, body): The Promise of Self-Supervision
+[ch36_s003] (p96, body): In the quest for artificial intelligence that transcends mere pattern recognition, self-supervision emerges as a beacon of hope—a path toward systems that can learn from the world without constant human guidance. The promise of self-supervision lies not just in its technical efficiency but in its
+[ch36_s004] (p96, body): philosophical implications for how we understand intelligence itself.
+[ch36_s005] (p96, bullet): Learning without explicit human annotation
+[ch36_s006] (p96, bullet): Curiosity-driven exploration and discovery
+[ch36_s007] (p96, bullet): Moving toward more human-like learning processes The most compelling aspect of self-supervision is its potential to overcome the bottleneck of labeled data. For decades, the progress of machine learning has been constrained by the availability of human-annotated examples—a limitation that becomes increasingly acute as we tackle more complex and nuanced problems. Self-supervision offers a way to break free from this constraint, allowing systems to learn from the vast ocean of unlabeled data that surrounds us.
+[ch36_s008] (p96, body): The promise of self-supervision: learning from the structure of data without explicit human guidance
+[ch36_s009] (p96, body): Beyond practical considerations, self-supervision represents a paradigm shift
+[ch36_s010] (p96, body): in how we conceive of machine learning. Rather than viewing learning as a process of memorizing labeled examples, self-supervision frames it as an active process of discovery—of uncovering the hidden structure that underlies the data. This perspective aligns more closely with how humans learn, through exploration, curiosity, and the gradual refinement of understanding.
+[ch36_s011] (p96, quote): "Self-supervised learning is not just a technical innovation— it's a philosophical reimagining of how machines can learn. By creating systems that can teach themselves, we are moving closer to AI that can truly understand rather than merely recognize patterns." — Yann LeCun
+[ch36_s012] (p96, body): The promise of self-supervision extends beyond technical performance to the very nature of intelligence itself. By demonstrating that machines can learn meaningful representations without explicit supervision, these systems challenge our assumptions about what intelligence requires and suggest new pathways toward more general and robust forms of artificial intelligence.
+[ch36_s013] (p97, heading): C H A P T E R 3 6
+[ch36_s014] (p97, body): The Promise of Self-Supervision
+[ch36_s015] (p97, body): The transformative potential of self-supervision extends beyond technical performance to challenge our fundamental understanding of intelligence and learning. By creating systems that can learn without explicit supervision, we are not just developing more efficient algorithms—we are exploring new paradigms of intelligence that may ultimately reshape our relationship with machines.
+[ch36_s016] (p97, bullet): Scaling laws and emergent capabilities
+[ch36_s017] (p97, bullet): Democratizing access to AI through reduced labeling requirements
+[ch36_s018] (p97, bullet): Applications in scientific discovery and beyond One of the most exciting aspects of self-supervised learning is the emergence of scaling laws—consistent relationships between model size, data quantity, and performance. As these systems grow larger and are trained on more data, new capabilities emerge spontaneously, much like how complex behaviors emerge from simple rules in nature. This suggests that we may be on the cusp of a qualitative leap in AI capabilities.
+[ch36_s019] (p97, body): The scaling potential of self-supervised learning: as models and data grow, new capabilities emerge spontaneously
+[ch36_s020] (p97, body): Beyond performance metrics, self-supervision promises to democratize AI by reducing the dependency on expensive and time-consuming human annotation. This could open up AI applications in domains where labeled data is scarce or impossible to obtain—from specialized scientific fields to languages with limited digital resources.
+[ch36_s021] (p97, quote): "Self-supervised learning represents not just a technical advancement but a philosophical shift in how we approach artificial intelligence. By creating systems that can learn from the world without constant human guidance, we are moving toward AI that is more autonomous, more adaptable, and ultimately more intelligent." — Geoffrey Hinton
+[ch36_s022] (p97, body): Perhaps the most profound promise of self-supervision lies in its potential to bridge the gap between artificial and natural intelligence. By developing systems that learn through exploration and discovery rather than explicit instruction, we are creating AI that more closely resembles how humans and animals learn—suggesting that the path to truly intelligent machines may lie not in bigger datasets or more complex algorithms, but in more natural forms of learning.
+
+=== UNIT ch37 | Chapter 37: The Next Frontier: General and Robust AI | pdf:98,99 | printed: | words:680 ===
+[ch37_s001] (p98, heading): C H A P T E R 3 7
+[ch37_s002] (p98, body): The Next Frontier: General and Robust AI
+[ch37_s003] (p98, body): As we stand at the threshold of a new era in artificial intelligence, the horizon beckons with the promise of systems that are not just powerful but general— not just accurate but robust. The next frontier in AI is not merely about scaling up existing approaches but about fundamentally reimagining what intelligence means and how it can be embodied in our machines.
+[ch37_s004] (p98, bullet): Beyond narrow AI to general intelligence
+[ch37_s005] (p98, bullet): Building systems that withstand real-world challenges
+[ch37_s006] (p98, bullet): The integration of perception, reasoning, and action The quest for general artificial intelligence represents the culmination of decades of research—a vision of systems that can learn, reason, and adapt across a wide range of domains, much like human intelligence. Unlike today's specialized AI systems that excel at specific tasks but fail when faced with even minor variations, general AI would possess the flexibility and adaptability that characterize natural intelligence.
+[ch37_s007] (p98, body): The next frontier: moving beyond narrow AI to systems that can learn, reason, and adapt across diverse domains
+[ch37_s008] (p98, body): Complementing generality is the challenge of robustness—creating AI systems that can withstand the messiness of the real world. Current AI systems often fail when faced with situations that differ even slightly from their training data, revealing a brittleness that limits their practical utility. Robust AI would be able to handle uncertainty, adapt to novel situations, and maintain performance in the face of adversarial attacks or distribution shifts.
+[ch37_s009] (p98, quote): "The next frontier in AI is not just about building more powerful systems, but about building more intelligent ones— systems that can reason, adapt, and understand in ways that transcend mere pattern matching. This is the challenge that will define the coming decades of AI research." — Yoshua Bengio
+[ch37_s010] (p98, body): The path toward general and robust AI will likely require fundamental breakthroughs in how we conceptualize and implement intelligence. It may demand new architectures that better integrate perception, reasoning, and action; new learning paradigms that go beyond supervised and self- supervised approaches; and new ways of evaluating intelligence that capture its multifaceted nature.
+[ch37_s011] (p99, heading): C H A P T E R 3 7
+[ch37_s012] (p99, body): The Next Frontier: General and Robust AI
+[ch37_s013] (p99, body): The philosophical implications of pursuing general and robust AI extend beyond technical considerations to challenge our understanding of
+[ch37_s014] (p99, body): intelligence itself. What does it mean to create a system that can reason, adapt, and understand across diverse domains? How do we evaluate such intelligence when it transcends narrow task performance?
+[ch37_s015] (p99, bullet): New paradigms for evaluating general intelligence
+[ch37_s016] (p99, bullet): Balancing capability with safety and alignment
+[ch37_s017] (p99, bullet): Societal implications of advanced AI systems One of the greatest challenges in developing general AI is creating evaluation frameworks that capture the multifaceted nature of intelligence. Traditional benchmarks measure performance on specific tasks, but general intelligence requires assessment across diverse domains, adaptability to novel situations, and the ability to transfer knowledge between contexts.
+[ch37_s018] (p99, body): The challenge of general AI: creating systems that can reason, adapt, and understand across diverse domains
+[ch37_s019] (p99, body): Complementary to the technical challenges are the ethical considerations
+[ch37_s020] (p99, body): that accompany the development of more powerful AI systems. As AI becomes more general and robust, questions of alignment, control, and societal impact become increasingly urgent. The pursuit of general AI must be accompanied by a parallel effort to ensure these systems remain aligned with human values and beneficial to humanity.
+[ch37_s021] (p99, quote): "The next frontier in AI is not just about technical breakthroughs—it's about philosophical ones. As we create systems that approach human-level generality, we must confront fundamental questions about intelligence, consciousness, and our role as creators of new forms of mind." — Stuart Russell
+[ch37_s022] (p99, body): Despite these challenges, the pursuit of general and robust AI represents one of the most ambitious endeavors in human history—an attempt to create intelligence that rivals or surpasses our own. This quest is not merely about building better tools but about understanding the nature of intelligence itself, both artificial and biological. In this sense, the next frontier of AI is also a journey into the deepest questions about what it means to think, to understand, and to be intelligent.

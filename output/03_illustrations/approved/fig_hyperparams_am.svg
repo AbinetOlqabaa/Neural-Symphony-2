@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" width="760" height="310" style="background:#ffffff;font-family:'Noto Sans Ethiopic', 'Noto Serif Ethiopic', sans-serif;">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a5f"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect x="6" y="6" width="748" height="298" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="6" y="6" width="748" height="42" rx="10" fill="#1e3a5f"/>
+  <rect x="6" y="34" width="748" height="14" fill="#1e3a5f"/>
+  <text x="380" y="33" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold">የሃይፐርፓራሜትሮች ዳንስ — የፍለጋ ስልቶች ንጽጽር</text>
+      <rect x="40" y="70" width="210" height="200" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="145" y="94" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e3a5f">ግሪድ ፍለጋ (Grid)</text>
+      <g fill="#3b82f6">
+        <circle cx="95" cy="130" r="5"/><circle cx="145" cy="130" r="5"/><circle cx="195" cy="130" r="5"/>
+        <circle cx="95" cy="175" r="5"/><circle cx="145" cy="175" r="5"/><circle cx="195" cy="175" r="5"/>
+        <circle cx="95" cy="220" r="5"/><circle cx="145" cy="220" r="5"/><circle cx="195" cy="220" r="5"/>
+      </g>
+      <text x="145" y="253" text-anchor="middle" font-size="11" fill="#475569">ሥርዓታዊ ነገር ግን ውድ</text>
+
+      <rect x="275" y="70" width="210" height="200" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="380" y="94" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f766e">የዘፈቀደ ፍለጋ (Random)</text>
+      <g fill="#0f766e">
+        <circle cx="315" cy="122" r="5"/><circle cx="430" cy="134" r="5"/><circle cx="355" cy="160" r="5"/>
+        <circle cx="405" cy="185" r="5"/><circle cx="325" cy="205" r="5"/><circle cx="445" cy="218" r="5"/>
+        <circle cx="372" cy="228" r="5"/><circle cx="390" cy="128" r="5"/><circle cx="342" cy="188" r="5"/>
+      </g>
+      <text x="380" y="253" text-anchor="middle" font-size="11" fill="#065f46">አስፈላጊ መለኪያዎችን በፍጥነት ያገኛል</text>
+
+      <rect x="510" y="70" width="210" height="200" rx="8" fill="#f5f3ff" stroke="#8b5cf6"/>
+      <text x="615" y="94" text-anchor="middle" font-size="13" font-weight="bold" fill="#5b21b6">ቤይዥያን ማመቻቸት</text>
+      <path d="M 530 205 Q 575 125 615 165 T 700 135" fill="none" stroke="#6d28d9" stroke-width="2.5"/>
+      <circle cx="575" cy="155" r="6" fill="#d97706"/><circle cx="655" cy="148" r="7" fill="#0f766e"/>
+      <text x="615" y="253" text-anchor="middle" font-size="11" fill="#5b21b6">ካለፉ ውጤቶች እየተማረ ይመርጣል</text>
+    </svg>

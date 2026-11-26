@@ -1,0 +1,58 @@
+order,unit_id,kind,part,source_title,pdf_pages,expected_segs,verified_segs,ethiopic_chars,blockquotes,qa_status,qa_notes
+1,fm01_cover,front_matter,Front Matter,Title Page / Cover,1,3,3,48,0,PASS,Clean canonical unit
+2,fm02_copyright,front_matter,Front Matter,Copyright & Publication Information,2,8,8,291,0,PASS,Clean canonical unit
+3,fm03_dedication,front_matter,Front Matter,Dedication,3,2,2,84,0,PASS,Clean canonical unit
+4,fm04_toc,front_matter,Front Matter,Table of Contents,4,27,27,1299,0,PASS,Clean canonical unit
+5,fm05_authors_note,front_matter,Front Matter,Author's Note,5,2,2,433,0,PASS,Clean canonical unit
+6,fm06_preface,front_matter,Front Matter,Preface: The Whisper Before the Storm,6,5,5,1431,0,PASS,Clean canonical unit
+7,part01,part,Part I,Part I: Historical Foundations of Deep Learning — The Seeds of Intelligence,7,6,6,141,0,PASS,Clean canonical unit
+8,ch01,chapter,Part I,Chapter 1: Ancient Whispers: The Seeds of Intelligence,8,12,12,2275,1,PASS,Clean canonical unit
+9,ch02,chapter,Part I,Chapter 2: Logic and the Clockwork Mind,9,13,13,2796,1,PASS,Clean canonical unit
+10,part02,part,Part II,Part II: The Cybernetics Era — The Spark of Mind-Machine Romance,10,7,7,162,0,PASS,Clean canonical unit
+11,ch03,chapter,Part II,Chapter 3: McCulloch & Pitts: The Logic of Thought,11,16,16,2871,2,PASS,Clean canonical unit
+12,ch04,chapter,Part II,Chapter 4: Hebbian Learning: The Birth of Memory,12,19,19,3702,3,PASS,Clean canonical unit
+13,ch05,chapter,Part II,Chapter 5: Norbert Wiener and Cybernetics: Feedback is Life,13,23,23,4366,4,PASS,Clean canonical unit
+14,part03,part,Part III,Part III: The First Machines That Thought — Early Neural Networks,14,6,6,130,0,PASS,Clean canonical unit
+15,ch06,chapter,Part III,Chapter 6: Rosenblatt's Perceptron: Mind in Hardware,15,28,28,3948,3,PASS,Includes SCI-001 clarification note
+16,ch07,chapter,Part III,Chapter 7: Adaline: Analog Brains,16,23,23,3392,3,PASS,Clean canonical unit
+17,part04,part,Part IV,Part IV: The Winter — When the Dream Went Cold,17,7,7,159,0,PASS,Clean canonical unit
+18,ch08,chapter,Part IV,Chapter 8: The First AI Winter (1974-1980),"18,19,20",28,28,3267,3,PASS,Clean canonical unit
+19,part05,part,Part V,Part V: The Revival — Awakening the Depths,21,6,6,113,0,PASS,Clean canonical unit
+20,ch09,chapter,Part V,Chapter 9: Backpropagation Reborn (1986),"22,23,24",30,30,3326,3,PASS,Clean canonical unit
+21,ch10,chapter,Part V,Chapter 10: The Rise of the Multi-Layer Perceptron (MLP),"25,26,27",28,28,3388,3,PASS,Clean canonical unit
+22,part06,part,Part VI,Part VI: The Rise of Deep Architectures — Building the Mind's Cathedral,28,11,11,263,0,PASS,Clean canonical unit
+23,ch11,chapter,Part VI,Chapter 11: The Awakening of Depth,"29,30,31",30,30,3456,3,PASS,Clean canonical unit
+24,ch12,chapter,Part VI,Chapter 12: The Layered Renaissance: Stacking with Purpose,"32,33,34",28,28,3569,3,PASS,Clean canonical unit
+25,ch13,chapter,Part VI,Chapter 13: ReLU: The Spark That Ignited the Depth,"35,36",20,20,2166,2,PASS,Clean canonical unit
+26,ch14,chapter,Part VI,Chapter 14: Dropout and Regularization: Chaos as Teacher,"37,38,39",28,28,3614,3,PASS,Includes SCI-002 clarification note
+27,ch15,chapter,Part VI,Chapter 15: GPUs — The Muscle Behind the Dream,"40,41,42",28,28,3564,3,PASS,Clean canonical unit
+28,ch16,chapter,Part VI,Chapter 16: ImageNet and the Fall of Old AI,"43,44,45",29,29,3653,3,PASS,"Refined ILSVRC, Amazon Mechanical Turk, 2015 tense in Stage 04-05"
+29,ch17,chapter,Part VI,Chapter 17: Philosophers of Code: The Deep Learning Guild Awakens,"46,47,48",28,28,3803,3,PASS,Clean canonical unit
+30,part07,part,Part VII,Part VII: The Age of Convolutions and Recurrent Fire — Where Space Meets Time,49,8,8,196,0,PASS,Clean canonical unit
+31,ch18,chapter,Part VII,Chapter 18: Convolutional Neural Networks: The Eyes That Learned to See,"50,51",19,19,2358,2,PASS,Clean canonical unit
+32,ch19,chapter,Part VII,Chapter 19: Recurrent Neural Networks: The Memory Keepers,"56,57,58",30,30,3450,4,PASS,ch19_s009 equations promoted to dedicated formula display boxes
+33,ch20,chapter,Part VII,Chapter 20: The Poetry of Layers — Where Space Meets Time,"59,60,61",30,30,3887,3,PASS,Clean canonical unit
+34,ch21,chapter,Part VII,Chapter 21: Philosophical Musings: The Neural Odyssey Continues,"62,63",21,21,2241,2,PASS,Source page-2 repeated header (2x) deduplicated cleanly during assembly
+35,part08,part,Part VIII,Part VIII: Optimization and Training — The Alchemy of Mind Refinement,64,16,16,919,1,PASS,Clean canonical unit
+36,ch22,chapter,Part VIII,Chapter 22: The Art of Gradient Descent — A Journey Down the Slope,"65,66",20,20,2089,2,PASS,Source page-2 repeated header (2x) deduplicated cleanly during assembly
+37,ch23,chapter,Part VIII,Chapter 23: The Subtleties of Initialization and Normalization,"67,68",22,22,2234,2,PASS,Source page-2 repeated header (2x) deduplicated cleanly during assembly
+38,ch24,chapter,Part VIII,Chapter 24: Regularization — The Poetry of Restraint,"69,70",20,20,2116,2,PASS,Source page-2 repeated header (2x) deduplicated cleanly during assembly
+39,ch25,chapter,Part VIII,Chapter 25: The Curse and Blessing of Non-Convexity,"71,72",20,20,2466,2,PASS,Source page-2 repeated header (2x) deduplicated cleanly during assembly
+40,ch26,chapter,Part VIII,Chapter 26: The Dance of Hyperparameters,"73,74",21,21,2233,2,PASS,Source page-2 repeated header (2x) deduplicated cleanly during assembly
+41,part09,part,Part IX,Part IX: Energy-Based Models — The Quiet Pulse Beneath Learning,75,14,14,988,1,PASS,Clean canonical unit
+42,ch27,chapter,Part IX,Chapter 27: The Philosophy of Energy-Based Models (EBMs),"76,77",22,22,2108,2,PASS,Source page-2 repeated header (2x) deduplicated cleanly during assembly
+43,ch28,chapter,Part IX,Chapter 28: The Elegance of Minimum Energy States,"78,79",21,21,2246,2,PASS,Source page-2 repeated header (2x) deduplicated cleanly during assembly
+44,ch29,chapter,Part IX,Chapter 29: Applications and Philosophical Reach,"80,81",21,21,2297,2,PASS,Source page-2 repeated header (2x) deduplicated cleanly during assembly
+45,ch30,chapter,Part IX,Chapter 30: Challenges and the Road Ahead,"82,83",21,21,2236,2,PASS,Source page-2 repeated header (2x) deduplicated cleanly during assembly
+46,part10,part,Part X,Part X: Self-Supervised Learning — The Mind's Introspective Dance,84,8,8,171,0,PASS,Clean canonical unit
+47,ch31,chapter,Part X,Chapter 31: Learning Without Labels — The Renaissance of Curiosity,"85,86",21,21,2105,2,PASS,Source page-2 repeated header (2x) deduplicated cleanly during assembly
+48,ch32,chapter,Part X,Chapter 32: The Architectures of Inner Dialogue,"87,88",20,20,2086,2,PASS,Source page-2 repeated header (2x) deduplicated cleanly during assembly
+49,ch33,chapter,Part X,Chapter 33: Energy-Based Models' Kindred Spirit,"89,90",20,20,2324,2,PASS,Source page-2 repeated header (2x) deduplicated cleanly during assembly
+50,ch34,chapter,Part X,Chapter 34: Toward Robustness and Generalization,"91,92",22,22,2359,2,PASS,Source page-2 repeated header (2x) deduplicated cleanly during assembly
+51,part11,part,Part XI,Part XI: Toward Intelligence — The Dream Beyond Calculation,93,7,7,164,0,PASS,Clean canonical unit
+52,ch35,chapter,Part XI,Chapter 35: The Long Shadow of Common Sense,"94,95",21,21,2383,2,PASS,Source page-2 repeated header (2x) deduplicated cleanly during assembly
+53,ch36,chapter,Part XI,Chapter 36: The Promise of Self-Supervision,"96,97",22,22,2348,2,PASS,Source page-2 repeated header (2x) deduplicated cleanly during assembly
+54,ch37,chapter,Part XI,Chapter 37: The Next Frontier: General and Robust AI,"98,99",22,22,2565,2,PASS,Source page-2 repeated header (2x) deduplicated cleanly during assembly
+55,bm01_glossary,back_matter,Appendices,Glossary,100,49,49,1900,0,PASS,Clean canonical unit
+56,bm02_index,back_matter,Appendices,Index,101,84,84,678,0,PASS,Clean canonical unit
+57,var_p52_55_misbound,variant_insert,Source Variant / Misbound Pages (PDF pp. 52–55),"Source Variant & Misbound Pages (Part VIII Opener Variant, Part XI Opener Variant, Chapter 37 Alternate Opening, Glossary A–D Supplement)","52,53,54,55",48,48,2567,1,PASS,SRC-001 misbound PDF pp.52-55 preserved in dedicated appendix

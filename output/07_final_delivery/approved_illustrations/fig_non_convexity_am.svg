@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 310" width="740" height="310" style="background:#ffffff;font-family:'Noto Sans Ethiopic', 'Noto Serif Ethiopic', sans-serif;">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a5f"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect x="6" y="6" width="728" height="298" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="6" y="6" width="728" height="42" rx="10" fill="#1e3a5f"/>
+  <rect x="6" y="34" width="728" height="14" fill="#1e3a5f"/>
+  <text x="370" y="33" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold">የኖን-ኮንቬክስ ስህተት መልክዓ ምድር (Non-Convex Loss Surface)</text>
+      <line x1="65" y1="255" x2="675" y2="255" stroke="#64748b" stroke-width="1.5"/>
+      <path d="M 85 110 C 130 230, 175 230, 215 165 C 250 110, 285 140, 315 140 C 350 140, 385 250, 445 245 C 505 240, 540 130, 585 155 C 620 175, 645 120, 665 95" fill="none" stroke="#1e3a5f" stroke-width="3.5"/>
+      <circle cx="163" cy="202" r="7" fill="#d97706"/>
+      <text x="163" y="228" text-anchor="middle" font-size="12" font-weight="bold" fill="#92400e">አካባቢያዊ ዝቅተኛ (Local Min)</text>
+
+      <circle cx="300" cy="134" r="7" fill="#7c3aed"/>
+      <text x="300" y="114" text-anchor="middle" font-size="12" font-weight="bold" fill="#5b21b6">የኮርቻ ነጥብ (Saddle Point)</text>
+
+      <circle cx="435" cy="245" r="8" fill="#0f766e"/>
+      <text x="435" y="274" text-anchor="middle" font-size="12" font-weight="bold" fill="#065f46">ዓለም አቀፋዊ ዝቅተኛ (Global Min)</text>
+
+      <text x="370" y="295" text-anchor="middle" font-size="12" fill="#475569">ከፍተኛ መጠን ባላቸው ኒውራል ኔትወርኮች ውስጥ የኮርቻ ነጥቦች ከአካባቢያዊ ዝቅተኛ ይበልጥ የተለመዱ ናቸው</text>
+    </svg>

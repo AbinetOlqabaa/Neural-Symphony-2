@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 290" width="740" height="290" style="background:#ffffff;font-family:'Noto Sans Ethiopic', 'Noto Serif Ethiopic', sans-serif;">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a5f"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect x="6" y="6" width="728" height="278" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="6" y="6" width="728" height="42" rx="10" fill="#1e3a5f"/>
+  <rect x="6" y="34" width="728" height="14" fill="#1e3a5f"/>
+  <text x="370" y="33" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold">የመጀመሪያው የአርቲፊሻል ኢንተለጀንስ ክረምት (1974–1980)</text>
+      <rect x="42" y="78" width="195" height="148" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+      <text x="139" y="106" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e3a5f">1969፦ «ፐርሴፕትሮኖች»</text>
+      <text x="139" y="132" text-anchor="middle" font-size="12" fill="#334155">ሚንስኪ እና ፓፐርት</text>
+      <text x="139" y="156" text-anchor="middle" font-size="12" fill="#334155">የአንድ-ንብርብር ኔትወርክ</text>
+      <text x="139" y="178" text-anchor="middle" font-size="12" font-weight="bold" fill="#b91c1c">የXOR ችግርን መፍታት አለመቻል</text>
+
+      <rect x="272" y="78" width="195" height="148" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.8"/>
+      <text x="369" y="106" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e3a5f">1973፦ የላይትሂል ሪፖርት</text>
+      <text x="369" y="132" text-anchor="middle" font-size="12" fill="#334155">የብሪታንያ ሳይንስ ምክር ቤት</text>
+      <text x="369" y="156" text-anchor="middle" font-size="12" fill="#334155">የተጋነነ ተስፋ ትችት እና</text>
+      <text x="369" y="178" text-anchor="middle" font-size="12" font-weight="bold" fill="#b91c1c">የምርምር በጀት መቋረጥ</text>
+
+      <rect x="502" y="78" width="195" height="148" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+      <text x="599" y="106" text-anchor="middle" font-size="14" font-weight="bold" fill="#92400e">1974–1980፦ ክረምቱ</text>
+      <text x="599" y="132" text-anchor="middle" font-size="12" fill="#334155">የኒውራል ኔትወርክ ምርምር</text>
+      <text x="599" y="156" text-anchor="middle" font-size="12" fill="#334155">በዝምታ ውስጥ መቀጠሉ፤</text>
+      <text x="599" y="178" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f766e">ለ1986 ዳግም ልደት መሰናዳት</text>
+
+      <line x1="237" y1="152" x2="268" y2="152" stroke="#1e3a5f" stroke-width="2.5" marker-end="url(#arrow)"/>
+      <line x1="467" y1="152" x2="498" y2="152" stroke="#1e3a5f" stroke-width="2.5" marker-end="url(#arrow)"/>
+      <text x="370" y="260" text-anchor="middle" font-size="13" fill="#475569">ጥልቅ ትዕግሥት ከፍተኛውን የዲፕ ለርኒንግ አብዮት ከመቀስቀሱ በፊት የነበረው ወቅት</text>
+    </svg>

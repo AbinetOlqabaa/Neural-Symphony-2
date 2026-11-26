@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 290" width="740" height="290" style="background:#ffffff;font-family:'Noto Sans Ethiopic', 'Noto Serif Ethiopic', sans-serif;">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a5f"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect x="6" y="6" width="728" height="278" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="6" y="6" width="728" height="42" rx="10" fill="#1e3a5f"/>
+  <rect x="6" y="34" width="728" height="14" fill="#1e3a5f"/>
+  <text x="370" y="33" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold">ሲፒዩ (CPU) vs ጂፒዩ (GPU) — የትይዩ ማትሪክስ ስሌት ኃይል</text>
+      <rect x="50" y="75" width="290" height="175" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.8"/>
+      <text x="195" y="99" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e3a5f">ሲፒዩ (CPU — ተከታታይ ሂደት)</text>
+      <rect x="95" y="120" width="90" height="48" rx="5" fill="#94a3b8"/><text x="140" y="149" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">ኮር 1</text>
+      <rect x="205" y="120" width="90" height="48" rx="5" fill="#94a3b8"/><text x="250" y="149" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">ኮር 2</text>
+      <rect x="95" y="178" width="90" height="48" rx="5" fill="#94a3b8"/><text x="140" y="207" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">ኮር 3</text>
+      <rect x="205" y="178" width="90" height="48" rx="5" fill="#94a3b8"/><text x="250" y="207" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">ኮር 4</text>
+
+      <rect x="400" y="75" width="290" height="175" rx="8" fill="#ecfdf5" stroke="#0f766e" stroke-width="1.8"/>
+      <text x="545" y="99" text-anchor="middle" font-size="13" font-weight="bold" fill="#065f46">ጂፒዩ (GPU — በሺዎች ትይዩ ኮሮች)</text>
+      <g fill="#0f766e">
+        <rect x="425" y="118" width="28" height="20" rx="3"/><rect x="461" y="118" width="28" height="20" rx="3"/><rect x="497" y="118" width="28" height="20" rx="3"/><rect x="533" y="118" width="28" height="20" rx="3"/><rect x="569" y="118" width="28" height="20" rx="3"/><rect x="605" y="118" width="28" height="20" rx="3"/><rect x="641" y="118" width="28" height="20" rx="3"/>
+        <rect x="425" y="146" width="28" height="20" rx="3"/><rect x="461" y="146" width="28" height="20" rx="3"/><rect x="497" y="146" width="28" height="20" rx="3"/><rect x="533" y="146" width="28" height="20" rx="3"/><rect x="569" y="146" width="28" height="20" rx="3"/><rect x="605" y="146" width="28" height="20" rx="3"/><rect x="641" y="146" width="28" height="20" rx="3"/>
+        <rect x="425" y="174" width="28" height="20" rx="3"/><rect x="461" y="174" width="28" height="20" rx="3"/><rect x="497" y="174" width="28" height="20" rx="3"/><rect x="533" y="174" width="28" height="20" rx="3"/><rect x="569" y="174" width="28" height="20" rx="3"/><rect x="605" y="174" width="28" height="20" rx="3"/><rect x="641" y="174" width="28" height="20" rx="3"/>
+        <rect x="425" y="202" width="28" height="20" rx="3"/><rect x="461" y="202" width="28" height="20" rx="3"/><rect x="497" y="202" width="28" height="20" rx="3"/><rect x="533" y="202" width="28" height="20" rx="3"/><rect x="569" y="202" width="28" height="20" rx="3"/><rect x="605" y="202" width="28" height="20" rx="3"/><rect x="641" y="202" width="28" height="20" rx="3"/>
+      </g>
+      <text x="370" y="274" text-anchor="middle" font-size="12" fill="#475569">የኒውራል ኔትወርክ ማትሪክስ ማባዛቶች በጂፒዩ ትይዩ ኮሮች ላይ በከፍተኛ ፍጥነት ይከናወናሉ</text>
+    </svg>

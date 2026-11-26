@@ -1,0 +1,1 @@
+chapter_id,batch_id,source_pdf_start,source_pdf_end,source_segments,target_file,paragraphs_expected,paragraphs_verified,figures_tables_checked,qa_status,reviewer,notes

@@ -1,0 +1,21 @@
+# Publication Readiness Checklist
+
+- [ ] Source PDF integrity and full page coverage verified
+- [ ] Complete chapter/section map and source ranges confirmed
+- [ ] Every chapter translated without summarization or omission
+- [ ] Chapter QA reports passed
+- [ ] Scientific verification completed where applicable
+- [ ] Editorial review completed
+- [ ] Terminology audit passed
+- [ ] Illustration and table inventory reconciled
+- [ ] Cross-chapter continuity review passed
+- [ ] Full-book source-to-target comparison completed
+- [ ] Critical and major issues resolved and rechecked
+- [ ] Master DOCX compiled and validated
+- [ ] TOC, numbering, captions, notes, references and cross-references checked
+- [ ] Fonts and Amharic glyph shaping verified
+- [ ] Print PDF rendered and visually inspected
+- [ ] All final pages and visual elements checked
+- [ ] Final reports and registers included
+- [ ] Deliverable files open and archive integrity verified
+- [ ] Remaining minor issues disclosed
